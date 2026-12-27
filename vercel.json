@@ -1,0 +1,44 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix frontend ci",
+  "buildCommand": "npm --prefix frontend run build",
+  "outputDirectory": "frontend/dist",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{crop_yield_predictor.pkl,feature_scaler.pkl,label_encoders.pkl,model_info.json,dataset_insights.json}",
+      "excludeFiles": "{*.csv,*.ipynb,train_model.py,requirements-train.txt,frontend/**,README.md}",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/health",
+      "destination": "/api/index.py?__path=/health"
+    },
+    {
+      "source": "/predict",
+      "destination": "/api/index.py?__path=/predict"
+    },
+    {
+      "source": "/api/metadata",
+      "destination": "/api/index.py?__path=/api/metadata"
+    },
+    {
+      "source": "/api/metrics",
+      "destination": "/api/index.py?__path=/api/metrics"
+    },
+    {
+      "source": "/api/insights",
+      "destination": "/api/index.py?__path=/api/insights"
+    },
+    {
+      "source": "/api/predict",
+      "destination": "/api/index.py?__path=/api/predict"
+    },
+    {
+      "source": "/((?!api/|assets/|favicon|apple-touch-icon|health$|predict$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

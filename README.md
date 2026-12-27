@@ -7,7 +7,8 @@ An end-to-end machine learning web application for predicting global crop yields
 The original Colab notebook export accidentally loaded `pesticides.csv` (`csv_files[0]`) instead of `yield_df.csv`, and `app.py` contained an unexecutable generator snippet. This repository now provides:
 
 - **`train_model.py`** — Clean, reproducible training and evaluation pipeline on deduplicated `yield_df.csv`.
-- **`app.py`** — Flask REST API serving live yield predictions, sensitivity analysis, dataset insights, model diagnostics, and the built Vite frontend from a single origin.
+- **`api/index.py`** — Flask REST API serving live yield predictions, sensitivity analysis, dataset insights, model diagnostics (runs as a Vercel serverless function in production, and serves `frontend/dist` locally).
+- **`vercel.json`** — Unified Vercel deployment config (static Vite CDN build + Python serverless API, no Services beta needed).
 - **`frontend/`** — React 19 + TypeScript + Tailwind CSS v4 + Motion (`motion/react`) interface with `Barlow` and `Instrument Serif` typography, custom leaf favicon, animated stats section, live predictor, full ML diagnostics dashboard, and dataset explorer.
 
 ---
@@ -145,9 +146,12 @@ All 5 models were trained and evaluated on the exact same deduplicated 80/20 cro
 
 ```text
 Crop-Yield-AI_IBM_ELITE/
-├── app.py                        # Flask API + production SPA server
+├── api/
+│   └── index.py                  # Flask API (Vercel serverless function + local server)
+├── vercel.json                   # Vercel CDN + Python serverless routing config
 ├── train_model.py                # Reproducible training & evaluation pipeline
-├── requirements.txt              # Python dependencies
+├── requirements.txt              # Runtime dependencies (pinned to match .pkl ABI, no pandas)
+├── requirements-train.txt        # Training dependencies (adds pandas)
 ├── crop_yield_predictor.pkl      # Trained Extra Trees model (40.40 MB)
 ├── feature_scaler.pkl            # Fitted StandardScaler
 ├── label_encoders.pkl            # Fitted LabelEncoders (Area, Item)
@@ -184,6 +188,7 @@ Crop-Yield-AI_IBM_ELITE/
 ```bash
 pip install -r requirements.txt
 # Optional: retrain all 5 models and regenerate artifacts & metrics
+pip install -r requirements-train.txt
 python train_model.py
 ```
 
@@ -195,13 +200,16 @@ npm run build
 cd ..
 ```
 
-### 3. Run the Full Site
+### 3. Run Locally
 ```bash
-python app.py
+python api/index.py
 ```
 Open **http://localhost:8080** in your browser.
 
-For frontend development with hot reload, run `python app.py` in one terminal and `cd frontend && npm run dev` in another (Vite proxies `/api`, `/predict`, and `/health` to `http://127.0.0.1:8080`).
+For frontend development with hot reload, run `python api/index.py` in one terminal and `cd frontend && npm run dev` in another (Vite proxies `/api`, `/predict`, and `/health` to `http://127.0.0.1:8080`).
+
+### 4. Deploy on Vercel
+Import the repository directly in Vercel with default root directory (`.`) — [vercel.json](vercel.json) automatically builds `frontend/dist` on Vercel's CDN and deploys `api/index.py` as a Python serverless function (with pinned runtime dependencies and `pandas` removed for a leaner bundle).
 
 ## API Endpoints
 

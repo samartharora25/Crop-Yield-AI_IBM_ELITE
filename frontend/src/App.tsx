@@ -67,7 +67,7 @@ export function App() {
       {apiError && (
         <div className="bg-rose-500/10 border-b border-rose-400/25 text-rose-200 text-xs text-center py-2.5 px-6">
           API connection issue: {apiError}. Start the backend with{' '}
-          <code className="font-mono text-white">python app.py</code>.
+          <code className="font-mono text-white">python api/index.py</code>.
         </div>
       )}
 
