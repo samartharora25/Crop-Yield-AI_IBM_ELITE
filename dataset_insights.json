@@ -1,0 +1,6668 @@
+{
+  "crop_summary": [
+    {
+      "crop": "Potatoes",
+      "avg_yield": 198665.7,
+      "median_yield": 180322.5,
+      "min_yield": 8406.0,
+      "max_yield": 501412.0,
+      "avg_rainfall": 1051.5,
+      "avg_pesticides": 30231.4,
+      "avg_temp": 18.82,
+      "records": 3956,
+      "countries": 95,
+      "tiers": {
+        "q1": 152748.0,
+        "q2": 224367.0
+      }
+    },
+    {
+      "crop": "Cassava",
+      "avg_yield": 145649.7,
+      "median_yield": 125305.0,
+      "min_yield": 11778.0,
+      "max_yield": 385818.0,
+      "avg_rainfall": 1499.6,
+      "avg_pesticides": 40346.3,
+      "avg_temp": 24.29,
+      "records": 1889,
+      "countries": 41,
+      "tiers": {
+        "q1": 100000.0,
+        "q2": 146398.0
+      }
+    },
+    {
+      "crop": "Sweet potatoes",
+      "avg_yield": 119656.5,
+      "median_yield": 99940.0,
+      "min_yield": 8799.0,
+      "max_yield": 400000.0,
+      "avg_rainfall": 1239.7,
+      "avg_pesticides": 37317.6,
+      "avg_temp": 22.18,
+      "records": 2593,
+      "countries": 53,
+      "tiers": {
+        "q1": 85962.0,
+        "q2": 123289.0
+      }
+    },
+    {
+      "crop": "Yams",
+      "avg_yield": 112105.6,
+      "median_yield": 92593.0,
+      "min_yield": 11475.0,
+      "max_yield": 250000.0,
+      "avg_rainfall": 1629.7,
+      "avg_pesticides": 64664.8,
+      "avg_temp": 23.19,
+      "records": 774,
+      "countries": 21,
+      "tiers": {
+        "q1": 91353.0,
+        "q2": 111590.0
+      }
+    },
+    {
+      "crop": "Plantains and others",
+      "avg_yield": 106041.3,
+      "median_yield": 89860.5,
+      "min_yield": 21350.0,
+      "max_yield": 418505.0,
+      "avg_rainfall": 1853.9,
+      "avg_pesticides": 7931.0,
+      "avg_temp": 24.24,
+      "records": 556,
+      "countries": 21,
+      "tiers": {
+        "q1": 71621.0,
+        "q2": 111141.0
+      }
+    },
+    {
+      "crop": "Rice, paddy",
+      "avg_yield": 41296.0,
+      "median_yield": 36408.0,
+      "min_yield": 2034.0,
+      "max_yield": 103895.0,
+      "avg_rainfall": 1188.6,
+      "avg_pesticides": 34914.0,
+      "avg_temp": 21.18,
+      "records": 3091,
+      "countries": 68,
+      "tiers": {
+        "q1": 29805.0,
+        "q2": 45739.0
+      }
+    },
+    {
+      "crop": "Maize",
+      "avg_yield": 37139.3,
+      "median_yield": 25557.0,
+      "min_yield": 849.0,
+      "max_yield": 207556.0,
+      "avg_rainfall": 1092.8,
+      "avg_pesticides": 30802.2,
+      "avg_temp": 19.75,
+      "records": 3824,
+      "countries": 92,
+      "tiers": {
+        "q1": 19432.7,
+        "q2": 40792.0
+      }
+    },
+    {
+      "crop": "Wheat",
+      "avg_yield": 30125.7,
+      "median_yield": 25296.0,
+      "min_yield": 1706.0,
+      "max_yield": 99387.0,
+      "avg_rainfall": 939.0,
+      "avg_pesticides": 33585.0,
+      "avg_temp": 17.85,
+      "records": 3539,
+      "countries": 82,
+      "tiers": {
+        "q1": 20773.7,
+        "q2": 30016.0
+      }
+    },
+    {
+      "crop": "Sorghum",
+      "avg_yield": 19099.8,
+      "median_yield": 13548.0,
+      "min_yield": 578.0,
+      "max_yield": 206000.0,
+      "avg_rainfall": 1008.5,
+      "avg_pesticides": 34746.0,
+      "avg_temp": 21.29,
+      "records": 2770,
+      "countries": 67,
+      "tiers": {
+        "q1": 8803.0,
+        "q2": 21697.0
+      }
+    },
+    {
+      "crop": "Soybeans",
+      "avg_yield": 16992.2,
+      "median_yield": 16006.0,
+      "min_yield": 50.0,
+      "max_yield": 41609.0,
+      "avg_rainfall": 1112.6,
+      "avg_pesticides": 38822.0,
+      "avg_temp": 19.44,
+      "records": 2940,
+      "countries": 58,
+      "tiers": {
+        "q1": 12023.0,
+        "q2": 20000.0
+      }
+    }
+  ],
+  "yearly_trend": [
+    {
+      "year": 1990,
+      "avg_yield": 66722.1,
+      "median_yield": 35872.0,
+      "avg_rainfall": 1173.8,
+      "avg_temp": 20.8,
+      "records": 1063
+    },
+    {
+      "year": 1991,
+      "avg_yield": 66496.0,
+      "median_yield": 35094.0,
+      "avg_rainfall": 1173.2,
+      "avg_temp": 20.6,
+      "records": 1063
+    },
+    {
+      "year": 1992,
+      "avg_yield": 66934.4,
+      "median_yield": 34773.5,
+      "avg_rainfall": 1146.7,
+      "avg_temp": 20.03,
+      "records": 1126
+    },
+    {
+      "year": 1993,
+      "avg_yield": 67568.5,
+      "median_yield": 34782.5,
+      "avg_rainfall": 1144.4,
+      "avg_temp": 20.06,
+      "records": 1130
+    },
+    {
+      "year": 1994,
+      "avg_yield": 68371.6,
+      "median_yield": 35157.0,
+      "avg_rainfall": 1145.9,
+      "avg_temp": 20.23,
+      "records": 1112
+    },
+    {
+      "year": 1995,
+      "avg_yield": 69462.7,
+      "median_yield": 35269.0,
+      "avg_rainfall": 1144.1,
+      "avg_temp": 20.31,
+      "records": 1129
+    },
+    {
+      "year": 1996,
+      "avg_yield": 69898.3,
+      "median_yield": 33278.0,
+      "avg_rainfall": 1145.5,
+      "avg_temp": 19.98,
+      "records": 1121
+    },
+    {
+      "year": 1997,
+      "avg_yield": 71120.5,
+      "median_yield": 36387.0,
+      "avg_rainfall": 1148.2,
+      "avg_temp": 20.2,
+      "records": 1115
+    },
+    {
+      "year": 1998,
+      "avg_yield": 71450.6,
+      "median_yield": 35111.0,
+      "avg_rainfall": 1148.2,
+      "avg_temp": 20.58,
+      "records": 1115
+    },
+    {
+      "year": 1999,
+      "avg_yield": 73496.1,
+      "median_yield": 35722.0,
+      "avg_rainfall": 1144.6,
+      "avg_temp": 20.43,
+      "records": 1123
+    },
+    {
+      "year": 2000,
+      "avg_yield": 75197.4,
+      "median_yield": 36715.0,
+      "avg_rainfall": 1145.9,
+      "avg_temp": 20.3,
+      "records": 1129
+    },
+    {
+      "year": 2001,
+      "avg_yield": 76487.6,
+      "median_yield": 37470.0,
+      "avg_rainfall": 1146.5,
+      "avg_temp": 20.43,
+      "records": 1128
+    },
+    {
+      "year": 2002,
+      "avg_yield": 77542.7,
+      "median_yield": 38613.0,
+      "avg_rainfall": 1149.4,
+      "avg_temp": 20.68,
+      "records": 1127
+    },
+    {
+      "year": 2004,
+      "avg_yield": 80538.7,
+      "median_yield": 39810.0,
+      "avg_rainfall": 1144.8,
+      "avg_temp": 20.46,
+      "records": 1141
+    },
+    {
+      "year": 2005,
+      "avg_yield": 79875.7,
+      "median_yield": 38989.0,
+      "avg_rainfall": 1140.1,
+      "avg_temp": 20.55,
+      "records": 1127
+    },
+    {
+      "year": 2006,
+      "avg_yield": 80254.7,
+      "median_yield": 39390.0,
+      "avg_rainfall": 1134.2,
+      "avg_temp": 20.41,
+      "records": 1135
+    },
+    {
+      "year": 2007,
+      "avg_yield": 82466.3,
+      "median_yield": 41536.0,
+      "avg_rainfall": 1142.6,
+      "avg_temp": 20.5,
+      "records": 1148
+    },
+    {
+      "year": 2008,
+      "avg_yield": 84226.8,
+      "median_yield": 42311.0,
+      "avg_rainfall": 1142.8,
+      "avg_temp": 20.33,
+      "records": 1150
+    },
+    {
+      "year": 2009,
+      "avg_yield": 85256.6,
+      "median_yield": 44049.0,
+      "avg_rainfall": 1140.0,
+      "avg_temp": 20.48,
+      "records": 1123
+    },
+    {
+      "year": 2010,
+      "avg_yield": 86406.9,
+      "median_yield": 45975.0,
+      "avg_rainfall": 1143.7,
+      "avg_temp": 20.61,
+      "records": 1151
+    },
+    {
+      "year": 2011,
+      "avg_yield": 88779.5,
+      "median_yield": 48728.0,
+      "avg_rainfall": 1135.6,
+      "avg_temp": 20.3,
+      "records": 1145
+    },
+    {
+      "year": 2012,
+      "avg_yield": 88619.5,
+      "median_yield": 47860.0,
+      "avg_rainfall": 1150.0,
+      "avg_temp": 20.55,
+      "records": 1166
+    },
+    {
+      "year": 2013,
+      "avg_yield": 90361.7,
+      "median_yield": 49591.0,
+      "avg_rainfall": 1150.4,
+      "avg_temp": 20.88,
+      "records": 1165
+    }
+  ],
+  "top_regions": [
+    {
+      "area": "United Kingdom",
+      "avg_yield": 240956.5,
+      "avg_rainfall": 1220.0,
+      "avg_temp": 9.53,
+      "avg_pesticides": 28159.4,
+      "crops": 2,
+      "records": 184
+    },
+    {
+      "area": "Denmark",
+      "avg_yield": 214033.0,
+      "avg_rainfall": 703.0,
+      "avg_temp": 8.98,
+      "avg_pesticides": 3909.8,
+      "crops": 3,
+      "records": 50
+    },
+    {
+      "area": "Netherlands",
+      "avg_yield": 204151.2,
+      "avg_rainfall": 778.0,
+      "avg_temp": 10.18,
+      "avg_pesticides": 10430.4,
+      "crops": 3,
+      "records": 69
+    },
+    {
+      "area": "New Zealand",
+      "avg_yield": 191931.8,
+      "avg_rainfall": 1732.0,
+      "avg_temp": 13.2,
+      "avg_pesticides": 4068.5,
+      "crops": 4,
+      "records": 92
+    },
+    {
+      "area": "Switzerland",
+      "avg_yield": 144960.3,
+      "avg_rainfall": 1537.0,
+      "avg_temp": 7.91,
+      "avg_pesticides": 1824.9,
+      "crops": 4,
+      "records": 92
+    },
+    {
+      "area": "Germany",
+      "avg_yield": 143631.3,
+      "avg_rainfall": 700.0,
+      "avg_temp": 8.39,
+      "avg_pesticides": 35217.1,
+      "crops": 4,
+      "records": 270
+    },
+    {
+      "area": "Japan",
+      "avg_yield": 128729.8,
+      "avg_rainfall": 1668.0,
+      "avg_temp": 15.27,
+      "avg_pesticides": 70315.6,
+      "crops": 7,
+      "records": 784
+    },
+    {
+      "area": "Mauritius",
+      "avg_yield": 125586.3,
+      "avg_rainfall": 2041.0,
+      "avg_temp": 24.22,
+      "avg_pesticides": 647.8,
+      "crops": 5,
+      "records": 101
+    },
+    {
+      "area": "Jamaica",
+      "avg_yield": 122347.9,
+      "avg_rainfall": 2051.0,
+      "avg_temp": 27.34,
+      "avg_pesticides": 1071.8,
+      "crops": 7,
+      "records": 161
+    },
+    {
+      "area": "France",
+      "avg_yield": 114424.8,
+      "avg_rainfall": 867.0,
+      "avg_temp": 11.39,
+      "avg_pesticides": 85238.4,
+      "crops": 6,
+      "records": 138
+    },
+    {
+      "area": "Egypt",
+      "avg_yield": 114375.3,
+      "avg_rainfall": 51.0,
+      "avg_temp": 21.64,
+      "avg_pesticides": 7594.5,
+      "crops": 7,
+      "records": 322
+    },
+    {
+      "area": "Austria",
+      "avg_yield": 113044.4,
+      "avg_rainfall": 1110.0,
+      "avg_temp": 9.12,
+      "avg_pesticides": 3587.8,
+      "crops": 5,
+      "records": 96
+    }
+  ],
+  "pair_defaults": {
+    "Albania||Maize": {
+      "rainfall": 1485.0,
+      "pesticides": 628.8,
+      "temp": 16.45,
+      "historical_avg_yield": 42664.8,
+      "historical_latest_yield": 69533.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Albania||Potatoes": {
+      "rainfall": 1485.0,
+      "pesticides": 628.8,
+      "temp": 16.45,
+      "historical_avg_yield": 153105.0,
+      "historical_latest_yield": 260110.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Albania||Rice, paddy": {
+      "rainfall": 1485.0,
+      "pesticides": 121.0,
+      "temp": 16.05,
+      "historical_avg_yield": 33414.2,
+      "historical_latest_yield": 41786.0,
+      "latest_year": 1993,
+      "records": 4
+    },
+    "Albania||Sorghum": {
+      "rainfall": 1485.0,
+      "pesticides": 121.0,
+      "temp": 16.06,
+      "historical_avg_yield": 7638.0,
+      "historical_latest_yield": 3747.0,
+      "latest_year": 1992,
+      "records": 3
+    },
+    "Albania||Soybeans": {
+      "rainfall": 1485.0,
+      "pesticides": 628.8,
+      "temp": 16.45,
+      "historical_avg_yield": 14175.0,
+      "historical_latest_yield": 10000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Albania||Wheat": {
+      "rainfall": 1485.0,
+      "pesticides": 628.8,
+      "temp": 16.45,
+      "historical_avg_yield": 31575.3,
+      "historical_latest_yield": 41292.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Algeria||Maize": {
+      "rainfall": 89.0,
+      "pesticides": 1828.9,
+      "temp": 17.59,
+      "historical_avg_yield": 29027.9,
+      "historical_latest_yield": 33649.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Algeria||Potatoes": {
+      "rainfall": 89.0,
+      "pesticides": 1828.9,
+      "temp": 17.59,
+      "historical_avg_yield": 182414.0,
+      "historical_latest_yield": 303218.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Algeria||Rice, paddy": {
+      "rainfall": 89.0,
+      "pesticides": 1828.9,
+      "temp": 17.59,
+      "historical_avg_yield": 16959.9,
+      "historical_latest_yield": 17778.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Algeria||Sorghum": {
+      "rainfall": 89.0,
+      "pesticides": 2145.4,
+      "temp": 17.57,
+      "historical_avg_yield": 53727.0,
+      "historical_latest_yield": 60000.0,
+      "latest_year": 2013,
+      "records": 22
+    },
+    "Algeria||Wheat": {
+      "rainfall": 89.0,
+      "pesticides": 1828.9,
+      "temp": 17.59,
+      "historical_avg_yield": 12009.9,
+      "historical_latest_yield": 19100.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Angola||Cassava": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.24,
+      "historical_avg_yield": 90274.3,
+      "historical_latest_yield": 140517.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Angola||Maize": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.24,
+      "historical_avg_yield": 5753.9,
+      "historical_latest_yield": 9467.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Angola||Potatoes": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.24,
+      "historical_avg_yield": 59085.7,
+      "historical_latest_yield": 63303.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Angola||Rice, paddy": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.24,
+      "historical_avg_yield": 10808.6,
+      "historical_latest_yield": 12744.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Angola||Sorghum": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.33,
+      "historical_avg_yield": 2926.8,
+      "historical_latest_yield": 2415.0,
+      "latest_year": 2013,
+      "records": 13
+    },
+    "Angola||Soybeans": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.33,
+      "historical_avg_yield": 4235.5,
+      "historical_latest_yield": 4405.0,
+      "latest_year": 2013,
+      "records": 13
+    },
+    "Angola||Sweet potatoes": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.24,
+      "historical_avg_yield": 66975.2,
+      "historical_latest_yield": 73409.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Angola||Wheat": {
+      "rainfall": 1010.0,
+      "pesticides": 40.0,
+      "temp": 24.24,
+      "historical_avg_yield": 11861.1,
+      "historical_latest_yield": 9022.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Argentina||Cassava": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 100093.7,
+      "historical_latest_yield": 99459.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Maize": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 55650.3,
+      "historical_latest_yield": 66037.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Potatoes": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 262059.2,
+      "historical_latest_yield": 288984.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Rice, paddy": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 56250.7,
+      "historical_latest_yield": 67187.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Sorghum": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 42521.6,
+      "historical_latest_yield": 40852.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Soybeans": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 23940.8,
+      "historical_latest_yield": 25391.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Sweet potatoes": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 149563.1,
+      "historical_latest_yield": 147498.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Argentina||Wheat": {
+      "rainfall": 591.0,
+      "pesticides": 63700.2,
+      "temp": 17.69,
+      "historical_avg_yield": 24356.1,
+      "historical_latest_yield": 26581.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Armenia||Maize": {
+      "rainfall": 562.0,
+      "pesticides": 88.8,
+      "temp": 9.58,
+      "historical_avg_yield": 42032.8,
+      "historical_latest_yield": 67114.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Armenia||Potatoes": {
+      "rainfall": 562.0,
+      "pesticides": 88.8,
+      "temp": 9.58,
+      "historical_avg_yield": 151076.9,
+      "historical_latest_yield": 215290.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Armenia||Wheat": {
+      "rainfall": 562.0,
+      "pesticides": 88.8,
+      "temp": 9.58,
+      "historical_avg_yield": 22323.6,
+      "historical_latest_yield": 31273.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Australia||Maize": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 52767.9,
+      "historical_latest_yield": 64441.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Australia||Potatoes": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 330944.8,
+      "historical_latest_yield": 385434.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Australia||Rice, paddy": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 86220.7,
+      "historical_latest_yield": 102177.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Australia||Sorghum": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 26628.7,
+      "historical_latest_yield": 34419.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Australia||Soybeans": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 19005.8,
+      "historical_latest_yield": 22336.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Australia||Sweet potatoes": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 257610.8,
+      "historical_latest_yield": 344391.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Australia||Wheat": {
+      "rainfall": 534.0,
+      "pesticides": 34091.0,
+      "temp": 17.2,
+      "historical_avg_yield": 17481.1,
+      "historical_latest_yield": 17609.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Austria||Maize": {
+      "rainfall": 1110.0,
+      "pesticides": 3531.8,
+      "temp": 9.17,
+      "historical_avg_yield": 94485.8,
+      "historical_latest_yield": 81173.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Austria||Potatoes": {
+      "rainfall": 1110.0,
+      "pesticides": 3531.8,
+      "temp": 9.17,
+      "historical_avg_yield": 291058.0,
+      "historical_latest_yield": 285897.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Austria||Sorghum": {
+      "rainfall": 1110.0,
+      "pesticides": 3502.4,
+      "temp": 9.42,
+      "historical_avg_yield": 63873.2,
+      "historical_latest_yield": 52447.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Austria||Soybeans": {
+      "rainfall": 1110.0,
+      "pesticides": 3531.8,
+      "temp": 9.17,
+      "historical_avg_yield": 24285.3,
+      "historical_latest_yield": 19697.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Austria||Wheat": {
+      "rainfall": 1110.0,
+      "pesticides": 3531.8,
+      "temp": 9.17,
+      "historical_avg_yield": 50899.8,
+      "historical_latest_yield": 53743.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Azerbaijan||Maize": {
+      "rainfall": 447.0,
+      "pesticides": 148.7,
+      "temp": 12.66,
+      "historical_avg_yield": 36042.5,
+      "historical_latest_yield": 53903.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Azerbaijan||Potatoes": {
+      "rainfall": 447.0,
+      "pesticides": 148.7,
+      "temp": 12.66,
+      "historical_avg_yield": 120398.8,
+      "historical_latest_yield": 151999.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Azerbaijan||Rice, paddy": {
+      "rainfall": 447.0,
+      "pesticides": 148.7,
+      "temp": 12.66,
+      "historical_avg_yield": 31551.1,
+      "historical_latest_yield": 22808.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Azerbaijan||Sorghum": {
+      "rainfall": 447.0,
+      "pesticides": 148.7,
+      "temp": 12.46,
+      "historical_avg_yield": 3324.2,
+      "historical_latest_yield": 5000.0,
+      "latest_year": 2013,
+      "records": 12
+    },
+    "Azerbaijan||Soybeans": {
+      "rainfall": 447.0,
+      "pesticides": 148.7,
+      "temp": 12.7,
+      "historical_avg_yield": 7599.9,
+      "historical_latest_yield": 6457.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Azerbaijan||Wheat": {
+      "rainfall": 447.0,
+      "pesticides": 148.7,
+      "temp": 12.66,
+      "historical_avg_yield": 22316.8,
+      "historical_latest_yield": 26719.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Bahamas||Cassava": {
+      "rainfall": 1292.0,
+      "pesticides": 375.9,
+      "temp": 25.46,
+      "historical_avg_yield": 123149.1,
+      "historical_latest_yield": 221509.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Bahamas||Maize": {
+      "rainfall": 1292.0,
+      "pesticides": 375.9,
+      "temp": 25.46,
+      "historical_avg_yield": 37334.6,
+      "historical_latest_yield": 74465.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Bahamas||Plantains and others": {
+      "rainfall": 1292.0,
+      "pesticides": 268.2,
+      "temp": 25.61,
+      "historical_avg_yield": 77887.2,
+      "historical_latest_yield": 76928.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Bahamas||Sweet potatoes": {
+      "rainfall": 1292.0,
+      "pesticides": 375.9,
+      "temp": 25.46,
+      "historical_avg_yield": 33476.7,
+      "historical_latest_yield": 34953.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Bahrain||Potatoes": {
+      "rainfall": 83.0,
+      "pesticides": 12.2,
+      "temp": 27.01,
+      "historical_avg_yield": 162306.7,
+      "historical_latest_yield": 179569.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bahrain||Sweet potatoes": {
+      "rainfall": 83.0,
+      "pesticides": 14.1,
+      "temp": 26.13,
+      "historical_avg_yield": 118472.3,
+      "historical_latest_yield": 120000.0,
+      "latest_year": 1995,
+      "records": 6
+    },
+    "Bangladesh||Maize": {
+      "rainfall": 2666.0,
+      "pesticides": 3170.0,
+      "temp": 26.09,
+      "historical_avg_yield": 33703.6,
+      "historical_latest_yield": 65953.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bangladesh||Potatoes": {
+      "rainfall": 2666.0,
+      "pesticides": 3170.0,
+      "temp": 26.09,
+      "historical_avg_yield": 134269.1,
+      "historical_latest_yield": 193790.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bangladesh||Rice, paddy": {
+      "rainfall": 2666.0,
+      "pesticides": 3170.0,
+      "temp": 26.09,
+      "historical_avg_yield": 34424.1,
+      "historical_latest_yield": 45317.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bangladesh||Sorghum": {
+      "rainfall": 2666.0,
+      "pesticides": 3170.0,
+      "temp": 26.09,
+      "historical_avg_yield": 11766.8,
+      "historical_latest_yield": 11343.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bangladesh||Soybeans": {
+      "rainfall": 2666.0,
+      "pesticides": 13283.7,
+      "temp": 26.28,
+      "historical_avg_yield": 15247.3,
+      "historical_latest_yield": 14729.0,
+      "latest_year": 2013,
+      "records": 9
+    },
+    "Bangladesh||Sweet potatoes": {
+      "rainfall": 2666.0,
+      "pesticides": 3170.0,
+      "temp": 26.09,
+      "historical_avg_yield": 94739.8,
+      "historical_latest_yield": 97019.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bangladesh||Wheat": {
+      "rainfall": 2666.0,
+      "pesticides": 3170.0,
+      "temp": 26.09,
+      "historical_avg_yield": 20789.3,
+      "historical_latest_yield": 30138.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Belarus||Maize": {
+      "rainfall": 618.0,
+      "pesticides": 8306.3,
+      "temp": 6.71,
+      "historical_avg_yield": 34603.2,
+      "historical_latest_yield": 55656.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Belarus||Potatoes": {
+      "rainfall": 618.0,
+      "pesticides": 8306.3,
+      "temp": 6.71,
+      "historical_avg_yield": 161430.8,
+      "historical_latest_yield": 193536.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Belarus||Wheat": {
+      "rainfall": 618.0,
+      "pesticides": 8306.3,
+      "temp": 6.71,
+      "historical_avg_yield": 28004.7,
+      "historical_latest_yield": 30610.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Belgium||Maize": {
+      "rainfall": 847.0,
+      "pesticides": 6712.1,
+      "temp": 11.0,
+      "historical_avg_yield": 115525.2,
+      "historical_latest_yield": 111500.0,
+      "latest_year": 2013,
+      "records": 13
+    },
+    "Belgium||Potatoes": {
+      "rainfall": 847.0,
+      "pesticides": 6712.1,
+      "temp": 11.0,
+      "historical_avg_yield": 448891.5,
+      "historical_latest_yield": 454642.0,
+      "latest_year": 2013,
+      "records": 13
+    },
+    "Belgium||Wheat": {
+      "rainfall": 847.0,
+      "pesticides": 6712.1,
+      "temp": 11.0,
+      "historical_avg_yield": 84988.6,
+      "historical_latest_yield": 89349.0,
+      "latest_year": 2013,
+      "records": 13
+    },
+    "Botswana||Maize": {
+      "rainfall": 416.0,
+      "pesticides": 17.0,
+      "temp": 19.54,
+      "historical_avg_yield": 2350.1,
+      "historical_latest_yield": 849.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Botswana||Sorghum": {
+      "rainfall": 416.0,
+      "pesticides": 17.0,
+      "temp": 19.54,
+      "historical_avg_yield": 5175.9,
+      "historical_latest_yield": 3168.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Botswana||Wheat": {
+      "rainfall": 416.0,
+      "pesticides": 17.0,
+      "temp": 19.59,
+      "historical_avg_yield": 16530.7,
+      "historical_latest_yield": 8000.0,
+      "latest_year": 2008,
+      "records": 18
+    },
+    "Brazil||Cassava": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 133061.0,
+      "historical_latest_yield": 140795.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Maize": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 31937.5,
+      "historical_latest_yield": 52536.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Potatoes": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 195802.4,
+      "historical_latest_yield": 277517.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Rice, paddy": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 33090.0,
+      "historical_latest_yield": 50071.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Sorghum": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 20363.5,
+      "historical_latest_yield": 26817.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Soybeans": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 24153.9,
+      "historical_latest_yield": 29285.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Sweet potatoes": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 111718.9,
+      "historical_latest_yield": 130913.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Wheat": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 18952.9,
+      "historical_latest_yield": 27491.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Brazil||Yams": {
+      "rainfall": 1761.0,
+      "pesticides": 145552.0,
+      "temp": 24.68,
+      "historical_avg_yield": 92766.1,
+      "historical_latest_yield": 96078.0,
+      "latest_year": 2013,
+      "records": 206
+    },
+    "Bulgaria||Maize": {
+      "rainfall": 608.0,
+      "pesticides": 2747.2,
+      "temp": 9.51,
+      "historical_avg_yield": 40046.0,
+      "historical_latest_yield": 63943.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bulgaria||Potatoes": {
+      "rainfall": 608.0,
+      "pesticides": 2747.2,
+      "temp": 9.51,
+      "historical_avg_yield": 125901.7,
+      "historical_latest_yield": 146125.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bulgaria||Rice, paddy": {
+      "rainfall": 608.0,
+      "pesticides": 2747.2,
+      "temp": 9.51,
+      "historical_avg_yield": 42082.6,
+      "historical_latest_yield": 54945.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bulgaria||Sorghum": {
+      "rainfall": 608.0,
+      "pesticides": 2747.2,
+      "temp": 9.51,
+      "historical_avg_yield": 20214.8,
+      "historical_latest_yield": 26792.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bulgaria||Soybeans": {
+      "rainfall": 608.0,
+      "pesticides": 2747.2,
+      "temp": 9.51,
+      "historical_avg_yield": 11601.3,
+      "historical_latest_yield": 17976.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Bulgaria||Wheat": {
+      "rainfall": 608.0,
+      "pesticides": 2747.2,
+      "temp": 9.51,
+      "historical_avg_yield": 32461.2,
+      "historical_latest_yield": 41885.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Cassava": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 20144.8,
+      "historical_latest_yield": 13594.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Maize": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 15700.7,
+      "historical_latest_yield": 17353.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Potatoes": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 31272.0,
+      "historical_latest_yield": 19481.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Rice, paddy": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 20659.1,
+      "historical_latest_yield": 21993.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Sorghum": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 9247.3,
+      "historical_latest_yield": 10409.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Soybeans": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 12286.7,
+      "historical_latest_yield": 13512.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Sweet potatoes": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 86119.4,
+      "historical_latest_yield": 146793.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burkina Faso||Yams": {
+      "rainfall": 748.0,
+      "pesticides": 75.4,
+      "temp": 28.77,
+      "historical_avg_yield": 69062.9,
+      "historical_latest_yield": 58594.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Cassava": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 77533.3,
+      "historical_latest_yield": 68749.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Maize": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 11752.7,
+      "historical_latest_yield": 13218.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Potatoes": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 31633.3,
+      "historical_latest_yield": 62252.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Rice, paddy": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 30305.1,
+      "historical_latest_yield": 19130.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Sorghum": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 11563.2,
+      "historical_latest_yield": 6513.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Soybeans": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 8140.0,
+      "historical_latest_yield": 9554.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Sweet potatoes": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 67254.4,
+      "historical_latest_yield": 104528.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Wheat": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 7641.9,
+      "historical_latest_yield": 7276.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Burundi||Yams": {
+      "rainfall": 1274.0,
+      "pesticides": 117.6,
+      "temp": 21.32,
+      "historical_avg_yield": 59878.0,
+      "historical_latest_yield": 79279.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Cassava": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 123013.9,
+      "historical_latest_yield": 147894.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Maize": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 19288.8,
+      "historical_latest_yield": 19787.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Plantains and others": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 77233.3,
+      "historical_latest_yield": 119444.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Potatoes": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 42128.2,
+      "historical_latest_yield": 133560.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Rice, paddy": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 24096.7,
+      "historical_latest_yield": 11641.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Sorghum": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 11521.3,
+      "historical_latest_yield": 15074.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Soybeans": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 7566.8,
+      "historical_latest_yield": 13228.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Sweet potatoes": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 60614.8,
+      "historical_latest_yield": 54288.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Wheat": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 13319.0,
+      "historical_latest_yield": 12879.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Cameroon||Yams": {
+      "rainfall": 1604.0,
+      "pesticides": 813.8,
+      "temp": 25.21,
+      "historical_avg_yield": 87212.1,
+      "historical_latest_yield": 103844.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Canada||Maize": {
+      "rainfall": 537.0,
+      "pesticides": 38258.2,
+      "temp": 7.3,
+      "historical_avg_yield": 77691.3,
+      "historical_latest_yield": 95878.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Canada||Potatoes": {
+      "rainfall": 537.0,
+      "pesticides": 38258.2,
+      "temp": 7.3,
+      "historical_avg_yield": 122856.3,
+      "historical_latest_yield": 132270.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Canada||Soybeans": {
+      "rainfall": 537.0,
+      "pesticides": 38258.2,
+      "temp": 7.3,
+      "historical_avg_yield": 26128.0,
+      "historical_latest_yield": 28810.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Canada||Wheat": {
+      "rainfall": 537.0,
+      "pesticides": 38258.2,
+      "temp": 7.3,
+      "historical_avg_yield": 24823.8,
+      "historical_latest_yield": 35943.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Central African Republic||Cassava": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 30145.7,
+      "historical_latest_yield": 28375.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Central African Republic||Maize": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 10250.9,
+      "historical_latest_yield": 12446.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Central African Republic||Plantains and others": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 28220.9,
+      "historical_latest_yield": 28626.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Central African Republic||Potatoes": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 20516.2,
+      "historical_latest_yield": 11818.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Central African Republic||Rice, paddy": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 16429.0,
+      "historical_latest_yield": 18665.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Central African Republic||Sorghum": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 9353.9,
+      "historical_latest_yield": 10529.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Central African Republic||Yams": {
+      "rainfall": 1342.0,
+      "pesticides": 22.9,
+      "temp": 25.45,
+      "historical_avg_yield": 70110.7,
+      "historical_latest_yield": 78333.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Chile||Maize": {
+      "rainfall": 1522.0,
+      "pesticides": 13156.1,
+      "temp": 9.57,
+      "historical_avg_yield": 97418.5,
+      "historical_latest_yield": 106321.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Chile||Potatoes": {
+      "rainfall": 1522.0,
+      "pesticides": 13156.1,
+      "temp": 9.57,
+      "historical_avg_yield": 184835.3,
+      "historical_latest_yield": 233767.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Chile||Rice, paddy": {
+      "rainfall": 1522.0,
+      "pesticides": 13156.1,
+      "temp": 9.57,
+      "historical_avg_yield": 47915.4,
+      "historical_latest_yield": 62051.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Chile||Sweet potatoes": {
+      "rainfall": 1522.0,
+      "pesticides": 13156.1,
+      "temp": 9.57,
+      "historical_avg_yield": 74633.3,
+      "historical_latest_yield": 107692.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Chile||Wheat": {
+      "rainfall": 1522.0,
+      "pesticides": 13156.1,
+      "temp": 9.57,
+      "historical_avg_yield": 42180.4,
+      "historical_latest_yield": 58143.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Cassava": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 100703.6,
+      "historical_latest_yield": 99633.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Maize": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 21693.0,
+      "historical_latest_yield": 28246.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Plantains and others": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 75357.8,
+      "historical_latest_yield": 84230.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Potatoes": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 161685.0,
+      "historical_latest_yield": 185619.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Rice, paddy": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 44503.7,
+      "historical_latest_yield": 38371.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Sorghum": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 34259.6,
+      "historical_latest_yield": 32034.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Soybeans": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 21278.8,
+      "historical_latest_yield": 27250.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Wheat": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 18575.3,
+      "historical_latest_yield": 16938.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Colombia||Yams": {
+      "rainfall": 3240.0,
+      "pesticides": 51435.1,
+      "temp": 24.92,
+      "historical_avg_yield": 107315.9,
+      "historical_latest_yield": 109992.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Croatia||Maize": {
+      "rainfall": 1113.0,
+      "pesticides": 2388.0,
+      "temp": 10.74,
+      "historical_avg_yield": 56959.4,
+      "historical_latest_yield": 65000.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Croatia||Potatoes": {
+      "rainfall": 1113.0,
+      "pesticides": 2388.0,
+      "temp": 10.74,
+      "historical_avg_yield": 127598.6,
+      "historical_latest_yield": 158785.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Croatia||Sorghum": {
+      "rainfall": 1113.0,
+      "pesticides": 2388.0,
+      "temp": 10.74,
+      "historical_avg_yield": 37655.3,
+      "historical_latest_yield": 50203.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Croatia||Soybeans": {
+      "rainfall": 1113.0,
+      "pesticides": 2388.0,
+      "temp": 10.74,
+      "historical_avg_yield": 23121.3,
+      "historical_latest_yield": 23606.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Croatia||Wheat": {
+      "rainfall": 1113.0,
+      "pesticides": 2388.0,
+      "temp": 10.74,
+      "historical_avg_yield": 44340.0,
+      "historical_latest_yield": 48846.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Denmark||Maize": {
+      "rainfall": 703.0,
+      "pesticides": 4183.7,
+      "temp": 8.75,
+      "historical_avg_yield": 54408.2,
+      "historical_latest_yield": 59141.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Denmark||Potatoes": {
+      "rainfall": 703.0,
+      "pesticides": 3679.0,
+      "temp": 9.11,
+      "historical_avg_yield": 384700.0,
+      "historical_latest_yield": 415732.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Denmark||Wheat": {
+      "rainfall": 703.0,
+      "pesticides": 3679.0,
+      "temp": 9.11,
+      "historical_avg_yield": 71126.8,
+      "historical_latest_yield": 72992.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Dominican Republic||Cassava": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 68528.1,
+      "historical_latest_yield": 74585.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Maize": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 14112.7,
+      "historical_latest_yield": 15764.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Plantains and others": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 106333.0,
+      "historical_latest_yield": 199939.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Potatoes": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 164097.9,
+      "historical_latest_yield": 256603.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Rice, paddy": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 48334.2,
+      "historical_latest_yield": 45123.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Sorghum": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 21555.7,
+      "historical_latest_yield": 15303.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Sweet potatoes": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 65625.1,
+      "historical_latest_yield": 79812.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Dominican Republic||Yams": {
+      "rainfall": 1410.0,
+      "pesticides": 4971.0,
+      "temp": 26.79,
+      "historical_avg_yield": 61677.7,
+      "historical_latest_yield": 63432.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Ecuador||Cassava": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 39414.0,
+      "historical_latest_yield": 25112.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Maize": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 15979.3,
+      "historical_latest_yield": 23702.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Plantains and others": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 72854.1,
+      "historical_latest_yield": 49591.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Potatoes": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 75126.3,
+      "historical_latest_yield": 73131.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Rice, paddy": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 37499.2,
+      "historical_latest_yield": 38210.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Sorghum": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 15574.7,
+      "historical_latest_yield": 15608.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Soybeans": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 16401.7,
+      "historical_latest_yield": 16585.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Sweet potatoes": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 28960.3,
+      "historical_latest_yield": 19113.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ecuador||Wheat": {
+      "rainfall": 2274.0,
+      "pesticides": 7953.4,
+      "temp": 21.78,
+      "historical_avg_yield": 7112.0,
+      "historical_latest_yield": 7064.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Egypt||Maize": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 72140.7,
+      "historical_latest_yield": 77223.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Egypt||Potatoes": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 235445.0,
+      "historical_latest_yield": 266276.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Egypt||Rice, paddy": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 89234.7,
+      "historical_latest_yield": 95865.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Egypt||Sorghum": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 53126.4,
+      "historical_latest_yield": 53777.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Egypt||Soybeans": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 29355.1,
+      "historical_latest_yield": 34767.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Egypt||Sweet potatoes": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 261369.3,
+      "historical_latest_yield": 336781.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Egypt||Wheat": {
+      "rainfall": 51.0,
+      "pesticides": 5471.0,
+      "temp": 21.55,
+      "historical_avg_yield": 59956.0,
+      "historical_latest_yield": 66682.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "El Salvador||Cassava": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 141004.0,
+      "historical_latest_yield": 154928.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Maize": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 24787.7,
+      "historical_latest_yield": 29461.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Plantains and others": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 198605.2,
+      "historical_latest_yield": 153680.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Potatoes": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 211362.3,
+      "historical_latest_yield": 426047.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Rice, paddy": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 57832.2,
+      "historical_latest_yield": 61615.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Sorghum": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 15345.1,
+      "historical_latest_yield": 16633.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Soybeans": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 21732.7,
+      "historical_latest_yield": 19231.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "El Salvador||Sweet potatoes": {
+      "rainfall": 1784.0,
+      "pesticides": 3164.6,
+      "temp": 26.07,
+      "historical_avg_yield": 62197.9,
+      "historical_latest_yield": 58333.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Eritrea||Maize": {
+      "rainfall": 383.0,
+      "pesticides": 27.6,
+      "temp": 24.77,
+      "historical_avg_yield": 6138.6,
+      "historical_latest_yield": 10000.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Eritrea||Potatoes": {
+      "rainfall": 383.0,
+      "pesticides": 27.6,
+      "temp": 24.77,
+      "historical_avg_yield": 54150.3,
+      "historical_latest_yield": 12819.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Eritrea||Sorghum": {
+      "rainfall": 383.0,
+      "pesticides": 27.6,
+      "temp": 24.77,
+      "historical_avg_yield": 4609.0,
+      "historical_latest_yield": 1200.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Eritrea||Wheat": {
+      "rainfall": 383.0,
+      "pesticides": 27.6,
+      "temp": 24.77,
+      "historical_avg_yield": 7722.9,
+      "historical_latest_yield": 12000.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Estonia||Potatoes": {
+      "rainfall": 626.0,
+      "pesticides": 351.0,
+      "temp": 6.14,
+      "historical_avg_yield": 146277.2,
+      "historical_latest_yield": 193558.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Estonia||Wheat": {
+      "rainfall": 626.0,
+      "pesticides": 351.0,
+      "temp": 6.14,
+      "historical_avg_yield": 24943.7,
+      "historical_latest_yield": 32754.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Finland||Potatoes": {
+      "rainfall": 536.0,
+      "pesticides": 1475.4,
+      "temp": 5.62,
+      "historical_avg_yield": 234700.0,
+      "historical_latest_yield": 281312.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Finland||Wheat": {
+      "rainfall": 536.0,
+      "pesticides": 1475.4,
+      "temp": 5.62,
+      "historical_avg_yield": 35329.1,
+      "historical_latest_yield": 38215.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "France||Maize": {
+      "rainfall": 867.0,
+      "pesticides": 84011.0,
+      "temp": 11.46,
+      "historical_avg_yield": 85050.2,
+      "historical_latest_yield": 81592.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "France||Potatoes": {
+      "rainfall": 867.0,
+      "pesticides": 84011.0,
+      "temp": 11.46,
+      "historical_avg_yield": 395037.3,
+      "historical_latest_yield": 431560.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "France||Rice, paddy": {
+      "rainfall": 867.0,
+      "pesticides": 84011.0,
+      "temp": 11.46,
+      "historical_avg_yield": 53962.9,
+      "historical_latest_yield": 39400.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "France||Sorghum": {
+      "rainfall": 867.0,
+      "pesticides": 84011.0,
+      "temp": 11.46,
+      "historical_avg_yield": 57512.0,
+      "historical_latest_yield": 54344.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "France||Soybeans": {
+      "rainfall": 867.0,
+      "pesticides": 84011.0,
+      "temp": 11.46,
+      "historical_avg_yield": 25759.5,
+      "historical_latest_yield": 25599.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "France||Wheat": {
+      "rainfall": 867.0,
+      "pesticides": 84011.0,
+      "temp": 11.46,
+      "historical_avg_yield": 69226.7,
+      "historical_latest_yield": 72656.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Germany||Maize": {
+      "rainfall": 700.0,
+      "pesticides": 34431.7,
+      "temp": 9.31,
+      "historical_avg_yield": 86296.5,
+      "historical_latest_yield": 88276.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Germany||Potatoes": {
+      "rainfall": 700.0,
+      "pesticides": 34431.7,
+      "temp": 9.31,
+      "historical_avg_yield": 386553.3,
+      "historical_latest_yield": 398258.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Germany||Soybeans": {
+      "rainfall": 700.0,
+      "pesticides": 33423.5,
+      "temp": 9.27,
+      "historical_avg_yield": 18672.5,
+      "historical_latest_yield": 20000.0,
+      "latest_year": 2013,
+      "records": 63
+    },
+    "Germany||Wheat": {
+      "rainfall": 700.0,
+      "pesticides": 34431.7,
+      "temp": 9.31,
+      "historical_avg_yield": 72137.0,
+      "historical_latest_yield": 79979.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Ghana||Cassava": {
+      "rainfall": 1187.0,
+      "pesticides": 134.2,
+      "temp": 26.87,
+      "historical_avg_yield": 127174.7,
+      "historical_latest_yield": 182704.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ghana||Maize": {
+      "rainfall": 1187.0,
+      "pesticides": 134.2,
+      "temp": 26.87,
+      "historical_avg_yield": 15398.7,
+      "historical_latest_yield": 17240.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ghana||Plantains and others": {
+      "rainfall": 1187.0,
+      "pesticides": 134.2,
+      "temp": 26.87,
+      "historical_avg_yield": 88059.0,
+      "historical_latest_yield": 108397.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ghana||Rice, paddy": {
+      "rainfall": 1187.0,
+      "pesticides": 134.2,
+      "temp": 26.87,
+      "historical_avg_yield": 20719.5,
+      "historical_latest_yield": 26378.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ghana||Sorghum": {
+      "rainfall": 1187.0,
+      "pesticides": 134.2,
+      "temp": 26.87,
+      "historical_avg_yield": 10291.3,
+      "historical_latest_yield": 11369.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ghana||Sweet potatoes": {
+      "rainfall": 1187.0,
+      "pesticides": 350.8,
+      "temp": 27.02,
+      "historical_avg_yield": 15178.8,
+      "historical_latest_yield": 18243.0,
+      "latest_year": 2013,
+      "records": 17
+    },
+    "Ghana||Yams": {
+      "rainfall": 1187.0,
+      "pesticides": 134.2,
+      "temp": 26.87,
+      "historical_avg_yield": 129762.6,
+      "historical_latest_yield": 167820.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Maize": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 100805.0,
+      "historical_latest_yield": 106689.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Potatoes": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 201319.6,
+      "historical_latest_yield": 206787.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Rice, paddy": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 73696.6,
+      "historical_latest_yield": 83964.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Sorghum": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 24139.5,
+      "historical_latest_yield": 26357.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Soybeans": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 20298.0,
+      "historical_latest_yield": 27376.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Sweet potatoes": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 188079.6,
+      "historical_latest_yield": 221642.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Greece||Wheat": {
+      "rainfall": 652.0,
+      "pesticides": 8002.2,
+      "temp": 18.15,
+      "historical_avg_yield": 25223.7,
+      "historical_latest_yield": 27777.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Cassava": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 21114.2,
+      "historical_latest_yield": 12450.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Maize": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 19834.9,
+      "historical_latest_yield": 20827.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Plantains and others": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 291096.3,
+      "historical_latest_yield": 179551.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Potatoes": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 241157.9,
+      "historical_latest_yield": 247554.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Rice, paddy": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 26371.3,
+      "historical_latest_yield": 29387.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Sorghum": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 14193.7,
+      "historical_latest_yield": 17290.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Soybeans": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 27702.4,
+      "historical_latest_yield": 25333.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guatemala||Sweet potatoes": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 63339.8,
+      "historical_latest_yield": 63636.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Guatemala||Wheat": {
+      "rainfall": 1996.0,
+      "pesticides": 12004.3,
+      "temp": 19.88,
+      "historical_avg_yield": 21221.7,
+      "historical_latest_yield": 20240.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Cassava": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 73534.1,
+      "historical_latest_yield": 69000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Maize": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 13434.7,
+      "historical_latest_yield": 12500.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Plantains and others": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 52151.2,
+      "historical_latest_yield": 52200.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Potatoes": {
+      "rainfall": 1651.0,
+      "pesticides": 437.1,
+      "temp": 27.44,
+      "historical_avg_yield": 66121.5,
+      "historical_latest_yield": 75236.0,
+      "latest_year": 2013,
+      "records": 10
+    },
+    "Guinea||Rice, paddy": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 16365.8,
+      "historical_latest_yield": 12500.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Sorghum": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 11584.6,
+      "historical_latest_yield": 9592.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Sweet potatoes": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 39071.9,
+      "historical_latest_yield": 34607.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guinea||Yams": {
+      "rainfall": 1651.0,
+      "pesticides": 254.4,
+      "temp": 27.29,
+      "historical_avg_yield": 111880.7,
+      "historical_latest_yield": 113722.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guyana||Cassava": {
+      "rainfall": 2387.0,
+      "pesticides": 289.9,
+      "temp": 27.3,
+      "historical_avg_yield": 111279.1,
+      "historical_latest_yield": 109286.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guyana||Maize": {
+      "rainfall": 2387.0,
+      "pesticides": 289.9,
+      "temp": 27.3,
+      "historical_avg_yield": 14105.6,
+      "historical_latest_yield": 13841.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guyana||Plantains and others": {
+      "rainfall": 2387.0,
+      "pesticides": 289.9,
+      "temp": 27.3,
+      "historical_avg_yield": 33314.5,
+      "historical_latest_yield": 33143.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guyana||Rice, paddy": {
+      "rainfall": 2387.0,
+      "pesticides": 289.9,
+      "temp": 27.3,
+      "historical_avg_yield": 40341.3,
+      "historical_latest_yield": 49996.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Guyana||Sweet potatoes": {
+      "rainfall": 2387.0,
+      "pesticides": 289.9,
+      "temp": 27.37,
+      "historical_avg_yield": 144104.2,
+      "historical_latest_yield": 254655.0,
+      "latest_year": 2013,
+      "records": 16
+    },
+    "Guyana||Yams": {
+      "rainfall": 2387.0,
+      "pesticides": 289.9,
+      "temp": 27.37,
+      "historical_avg_yield": 92344.1,
+      "historical_latest_yield": 55067.0,
+      "latest_year": 2013,
+      "records": 16
+    },
+    "Haiti||Cassava": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 42625.2,
+      "historical_latest_yield": 44678.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Maize": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 7905.6,
+      "historical_latest_yield": 8545.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Plantains and others": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 67078.3,
+      "historical_latest_yield": 51436.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Potatoes": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 131075.9,
+      "historical_latest_yield": 127142.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Rice, paddy": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 21912.6,
+      "historical_latest_yield": 28789.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Sorghum": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 8157.9,
+      "historical_latest_yield": 8529.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Sweet potatoes": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 36549.6,
+      "historical_latest_yield": 90938.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Haiti||Yams": {
+      "rainfall": 1440.0,
+      "pesticides": 27.9,
+      "temp": 27.2,
+      "historical_avg_yield": 59442.7,
+      "historical_latest_yield": 110560.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Cassava": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 57524.2,
+      "historical_latest_yield": 76637.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Maize": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 14951.2,
+      "historical_latest_yield": 16214.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Plantains and others": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 118952.3,
+      "historical_latest_yield": 121433.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Potatoes": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 147942.7,
+      "historical_latest_yield": 163465.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Rice, paddy": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 37282.0,
+      "historical_latest_yield": 61214.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Sorghum": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 10863.8,
+      "historical_latest_yield": 11980.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Soybeans": {
+      "rainfall": 1976.0,
+      "pesticides": 4753.2,
+      "temp": 24.62,
+      "historical_avg_yield": 20444.4,
+      "historical_latest_yield": 20950.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Honduras||Sweet potatoes": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 63920.1,
+      "historical_latest_yield": 62500.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Honduras||Wheat": {
+      "rainfall": 1976.0,
+      "pesticides": 5283.9,
+      "temp": 24.61,
+      "historical_avg_yield": 5574.1,
+      "historical_latest_yield": 5528.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Hungary||Maize": {
+      "rainfall": 589.0,
+      "pesticides": 8231.5,
+      "temp": 10.67,
+      "historical_avg_yield": 55576.2,
+      "historical_latest_yield": 54373.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Hungary||Potatoes": {
+      "rainfall": 589.0,
+      "pesticides": 8231.5,
+      "temp": 10.67,
+      "historical_avg_yield": 210372.8,
+      "historical_latest_yield": 232630.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Hungary||Rice, paddy": {
+      "rainfall": 589.0,
+      "pesticides": 8231.5,
+      "temp": 10.67,
+      "historical_avg_yield": 33161.9,
+      "historical_latest_yield": 32727.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Hungary||Sorghum": {
+      "rainfall": 589.0,
+      "pesticides": 8231.5,
+      "temp": 10.67,
+      "historical_avg_yield": 22796.8,
+      "historical_latest_yield": 27111.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Hungary||Soybeans": {
+      "rainfall": 589.0,
+      "pesticides": 8231.5,
+      "temp": 10.67,
+      "historical_avg_yield": 20333.2,
+      "historical_latest_yield": 18597.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Hungary||Wheat": {
+      "rainfall": 589.0,
+      "pesticides": 8231.5,
+      "temp": 10.67,
+      "historical_avg_yield": 41416.1,
+      "historical_latest_yield": 46386.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "India||Cassava": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 282957.7,
+      "historical_latest_yield": 349594.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Maize": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 19370.5,
+      "historical_latest_yield": 25726.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Potatoes": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 182332.2,
+      "historical_latest_yield": 227606.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Rice, paddy": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 30332.5,
+      "historical_latest_yield": 36070.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Sorghum": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 8462.0,
+      "historical_latest_yield": 8502.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Soybeans": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 10369.5,
+      "historical_latest_yield": 10123.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Sweet potatoes": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 87871.9,
+      "historical_latest_yield": 101288.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "India||Wheat": {
+      "rainfall": 1083.0,
+      "pesticides": 46195.0,
+      "temp": 25.99,
+      "historical_avg_yield": 26576.9,
+      "historical_latest_yield": 31538.0,
+      "latest_year": 2013,
+      "records": 423
+    },
+    "Indonesia||Cassava": {
+      "rainfall": 2702.0,
+      "pesticides": 1597.0,
+      "temp": 27.18,
+      "historical_avg_yield": 149416.7,
+      "historical_latest_yield": 224601.0,
+      "latest_year": 2013,
+      "records": 136
+    },
+    "Indonesia||Maize": {
+      "rainfall": 2702.0,
+      "pesticides": 1597.0,
+      "temp": 27.18,
+      "historical_avg_yield": 31715.5,
+      "historical_latest_yield": 48441.0,
+      "latest_year": 2013,
+      "records": 136
+    },
+    "Indonesia||Potatoes": {
+      "rainfall": 2702.0,
+      "pesticides": 1597.0,
+      "temp": 27.18,
+      "historical_avg_yield": 156115.0,
+      "historical_latest_yield": 160184.0,
+      "latest_year": 2013,
+      "records": 136
+    },
+    "Indonesia||Rice, paddy": {
+      "rainfall": 2702.0,
+      "pesticides": 1597.0,
+      "temp": 27.18,
+      "historical_avg_yield": 45719.3,
+      "historical_latest_yield": 51520.0,
+      "latest_year": 2013,
+      "records": 136
+    },
+    "Indonesia||Soybeans": {
+      "rainfall": 2702.0,
+      "pesticides": 1597.0,
+      "temp": 27.18,
+      "historical_avg_yield": 12481.1,
+      "historical_latest_yield": 14161.0,
+      "latest_year": 2013,
+      "records": 136
+    },
+    "Indonesia||Sweet potatoes": {
+      "rainfall": 2702.0,
+      "pesticides": 1597.0,
+      "temp": 27.18,
+      "historical_avg_yield": 105047.4,
+      "historical_latest_yield": 147465.0,
+      "latest_year": 2013,
+      "records": 136
+    },
+    "Iraq||Maize": {
+      "rainfall": 216.0,
+      "pesticides": 828.6,
+      "temp": 21.87,
+      "historical_avg_yield": 22746.8,
+      "historical_latest_yield": 42214.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Iraq||Potatoes": {
+      "rainfall": 216.0,
+      "pesticides": 828.6,
+      "temp": 21.87,
+      "historical_avg_yield": 156896.8,
+      "historical_latest_yield": 170599.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Iraq||Rice, paddy": {
+      "rainfall": 216.0,
+      "pesticides": 828.6,
+      "temp": 21.87,
+      "historical_avg_yield": 25794.3,
+      "historical_latest_yield": 47162.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Iraq||Sorghum": {
+      "rainfall": 216.0,
+      "pesticides": 828.6,
+      "temp": 21.87,
+      "historical_avg_yield": 10695.6,
+      "historical_latest_yield": 19215.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Iraq||Soybeans": {
+      "rainfall": 216.0,
+      "pesticides": 828.6,
+      "temp": 21.87,
+      "historical_avg_yield": 10930.7,
+      "historical_latest_yield": 8163.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Iraq||Wheat": {
+      "rainfall": 216.0,
+      "pesticides": 828.6,
+      "temp": 21.87,
+      "historical_avg_yield": 11734.2,
+      "historical_latest_yield": 23068.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Ireland||Potatoes": {
+      "rainfall": 1118.0,
+      "pesticides": 2268.1,
+      "temp": 9.47,
+      "historical_avg_yield": 310907.7,
+      "historical_latest_yield": 383271.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ireland||Wheat": {
+      "rainfall": 1118.0,
+      "pesticides": 2268.1,
+      "temp": 9.47,
+      "historical_avg_yield": 84919.7,
+      "historical_latest_yield": 89983.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Italy||Maize": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 89894.7,
+      "historical_latest_yield": 86989.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Italy||Potatoes": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 237861.3,
+      "historical_latest_yield": 252483.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Italy||Rice, paddy": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 61618.1,
+      "historical_latest_yield": 66342.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Italy||Sorghum": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 59345.2,
+      "historical_latest_yield": 62061.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Italy||Soybeans": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 34446.7,
+      "historical_latest_yield": 33906.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Italy||Sweet potatoes": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 183889.0,
+      "historical_latest_yield": 227753.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Italy||Wheat": {
+      "rainfall": 832.0,
+      "pesticides": 81217.6,
+      "temp": 10.37,
+      "historical_avg_yield": 34699.3,
+      "historical_latest_yield": 38441.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Jamaica||Cassava": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 181393.8,
+      "historical_latest_yield": 187795.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Jamaica||Maize": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 12387.8,
+      "historical_latest_yield": 11883.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Jamaica||Plantains and others": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 171171.3,
+      "historical_latest_yield": 184149.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Jamaica||Potatoes": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 148116.7,
+      "historical_latest_yield": 165914.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Jamaica||Rice, paddy": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 26552.1,
+      "historical_latest_yield": 42000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Jamaica||Sweet potatoes": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 157632.7,
+      "historical_latest_yield": 172683.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Jamaica||Yams": {
+      "rainfall": 2051.0,
+      "pesticides": 909.7,
+      "temp": 27.34,
+      "historical_avg_yield": 159180.7,
+      "historical_latest_yield": 165476.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Japan||Maize": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 25189.5,
+      "historical_latest_yield": 27273.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Japan||Potatoes": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 310979.0,
+      "historical_latest_yield": 302133.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Japan||Rice, paddy": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 64096.1,
+      "historical_latest_yield": 67280.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Japan||Soybeans": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 16354.2,
+      "historical_latest_yield": 15520.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Japan||Sweet potatoes": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 237373.5,
+      "historical_latest_yield": 244119.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Japan||Wheat": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 36218.5,
+      "historical_latest_yield": 38616.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Japan||Yams": {
+      "rainfall": 1668.0,
+      "pesticides": 78735.4,
+      "temp": 15.59,
+      "historical_avg_yield": 210897.6,
+      "historical_latest_yield": 217415.0,
+      "latest_year": 2013,
+      "records": 112
+    },
+    "Kazakhstan||Maize": {
+      "rainfall": 250.0,
+      "pesticides": 7044.9,
+      "temp": 5.5,
+      "historical_avg_yield": 37227.9,
+      "historical_latest_yield": 52779.0,
+      "latest_year": 2013,
+      "records": 42
+    },
+    "Kazakhstan||Potatoes": {
+      "rainfall": 250.0,
+      "pesticides": 7044.9,
+      "temp": 5.5,
+      "historical_avg_yield": 127436.9,
+      "historical_latest_yield": 181522.0,
+      "latest_year": 2013,
+      "records": 42
+    },
+    "Kazakhstan||Rice, paddy": {
+      "rainfall": 250.0,
+      "pesticides": 7044.9,
+      "temp": 5.5,
+      "historical_avg_yield": 32809.3,
+      "historical_latest_yield": 38500.0,
+      "latest_year": 2013,
+      "records": 42
+    },
+    "Kazakhstan||Sorghum": {
+      "rainfall": 250.0,
+      "pesticides": 7044.9,
+      "temp": 5.5,
+      "historical_avg_yield": 15439.0,
+      "historical_latest_yield": 2258.0,
+      "latest_year": 2013,
+      "records": 42
+    },
+    "Kazakhstan||Soybeans": {
+      "rainfall": 250.0,
+      "pesticides": 7044.9,
+      "temp": 5.5,
+      "historical_avg_yield": 14479.9,
+      "historical_latest_yield": 19727.0,
+      "latest_year": 2013,
+      "records": 42
+    },
+    "Kazakhstan||Wheat": {
+      "rainfall": 250.0,
+      "pesticides": 7044.9,
+      "temp": 5.5,
+      "historical_avg_yield": 9874.0,
+      "historical_latest_yield": 10762.0,
+      "latest_year": 2013,
+      "records": 42
+    },
+    "Kenya||Cassava": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 98726.0,
+      "historical_latest_yield": 142470.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Maize": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 16497.2,
+      "historical_latest_yield": 16922.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Plantains and others": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 123835.6,
+      "historical_latest_yield": 119231.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Potatoes": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 130591.4,
+      "historical_latest_yield": 144262.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Rice, paddy": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 36481.9,
+      "historical_latest_yield": 39955.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Sorghum": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 7744.5,
+      "historical_latest_yield": 7550.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Soybeans": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 8933.7,
+      "historical_latest_yield": 12231.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Sweet potatoes": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 104458.4,
+      "historical_latest_yield": 124706.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Wheat": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 21424.2,
+      "historical_latest_yield": 27602.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Kenya||Yams": {
+      "rainfall": 630.0,
+      "pesticides": 1578.0,
+      "temp": 16.66,
+      "historical_avg_yield": 77034.7,
+      "historical_latest_yield": 135962.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Latvia||Potatoes": {
+      "rainfall": 641.0,
+      "pesticides": 594.5,
+      "temp": 6.51,
+      "historical_avg_yield": 146277.1,
+      "historical_latest_yield": 181648.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Latvia||Wheat": {
+      "rainfall": 641.0,
+      "pesticides": 594.5,
+      "temp": 6.51,
+      "historical_avg_yield": 29846.1,
+      "historical_latest_yield": 38857.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Lebanon||Maize": {
+      "rainfall": 661.0,
+      "pesticides": 1816.0,
+      "temp": 19.72,
+      "historical_avg_yield": 33603.7,
+      "historical_latest_yield": 35621.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lebanon||Potatoes": {
+      "rainfall": 661.0,
+      "pesticides": 1816.0,
+      "temp": 19.72,
+      "historical_avg_yield": 226491.6,
+      "historical_latest_yield": 260759.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lebanon||Sorghum": {
+      "rainfall": 661.0,
+      "pesticides": 1816.0,
+      "temp": 19.72,
+      "historical_avg_yield": 16793.3,
+      "historical_latest_yield": 20000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lebanon||Wheat": {
+      "rainfall": 661.0,
+      "pesticides": 1816.0,
+      "temp": 19.72,
+      "historical_avg_yield": 25581.1,
+      "historical_latest_yield": 32122.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lesotho||Maize": {
+      "rainfall": 788.0,
+      "pesticides": 0.3,
+      "temp": 14.62,
+      "historical_avg_yield": 7808.8,
+      "historical_latest_yield": 8227.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lesotho||Potatoes": {
+      "rainfall": 788.0,
+      "pesticides": 0.3,
+      "temp": 14.62,
+      "historical_avg_yield": 161995.7,
+      "historical_latest_yield": 173611.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lesotho||Sorghum": {
+      "rainfall": 788.0,
+      "pesticides": 0.3,
+      "temp": 14.62,
+      "historical_avg_yield": 6872.9,
+      "historical_latest_yield": 3051.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Lesotho||Wheat": {
+      "rainfall": 788.0,
+      "pesticides": 0.3,
+      "temp": 14.62,
+      "historical_avg_yield": 8493.5,
+      "historical_latest_yield": 12345.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Libya||Maize": {
+      "rainfall": 56.0,
+      "pesticides": 3277.1,
+      "temp": 20.11,
+      "historical_avg_yield": 18489.1,
+      "historical_latest_yield": 20000.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Libya||Potatoes": {
+      "rainfall": 56.0,
+      "pesticides": 3277.1,
+      "temp": 20.11,
+      "historical_avg_yield": 169057.6,
+      "historical_latest_yield": 196667.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Libya||Wheat": {
+      "rainfall": 56.0,
+      "pesticides": 3277.1,
+      "temp": 20.11,
+      "historical_avg_yield": 8459.5,
+      "historical_latest_yield": 7955.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Lithuania||Maize": {
+      "rainfall": 656.0,
+      "pesticides": 1023.6,
+      "temp": 6.7,
+      "historical_avg_yield": 32059.1,
+      "historical_latest_yield": 73953.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Lithuania||Potatoes": {
+      "rainfall": 656.0,
+      "pesticides": 1023.6,
+      "temp": 6.7,
+      "historical_avg_yield": 133727.0,
+      "historical_latest_yield": 148606.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Lithuania||Wheat": {
+      "rainfall": 656.0,
+      "pesticides": 1023.6,
+      "temp": 6.7,
+      "historical_avg_yield": 32992.3,
+      "historical_latest_yield": 43022.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Madagascar||Cassava": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 70506.2,
+      "historical_latest_yield": 77707.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Maize": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 12198.4,
+      "historical_latest_yield": 16288.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Potatoes": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 58799.5,
+      "historical_latest_yield": 59375.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Rice, paddy": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 26017.7,
+      "historical_latest_yield": 39449.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Sorghum": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 6452.3,
+      "historical_latest_yield": 5652.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Soybeans": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 6267.2,
+      "historical_latest_yield": 5867.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Sweet potatoes": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 61792.7,
+      "historical_latest_yield": 77058.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Madagascar||Wheat": {
+      "rainfall": 1513.0,
+      "pesticides": 114.5,
+      "temp": 19.96,
+      "historical_avg_yield": 23336.6,
+      "historical_latest_yield": 24122.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Cassava": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 120969.2,
+      "historical_latest_yield": 228041.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Maize": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 15033.3,
+      "historical_latest_yield": 21708.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Plantains and others": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 68535.6,
+      "historical_latest_yield": 100966.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Potatoes": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 121361.2,
+      "historical_latest_yield": 175414.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Rice, paddy": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 16908.1,
+      "historical_latest_yield": 19174.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Sorghum": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 6403.1,
+      "historical_latest_yield": 9647.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malawi||Soybeans": {
+      "rainfall": 1181.0,
+      "pesticides": 568.8,
+      "temp": 20.65,
+      "historical_avg_yield": 8733.9,
+      "historical_latest_yield": 9791.0,
+      "latest_year": 2013,
+      "records": 10
+    },
+    "Malawi||Wheat": {
+      "rainfall": 1181.0,
+      "pesticides": 173.2,
+      "temp": 20.62,
+      "historical_avg_yield": 9892.8,
+      "historical_latest_yield": 14058.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malaysia||Cassava": {
+      "rainfall": 2875.0,
+      "pesticides": 39406.5,
+      "temp": 27.24,
+      "historical_avg_yield": 153481.5,
+      "historical_latest_yield": 155321.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malaysia||Maize": {
+      "rainfall": 2875.0,
+      "pesticides": 39406.5,
+      "temp": 27.24,
+      "historical_avg_yield": 35204.5,
+      "historical_latest_yield": 88991.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malaysia||Rice, paddy": {
+      "rainfall": 2875.0,
+      "pesticides": 39406.5,
+      "temp": 27.24,
+      "historical_avg_yield": 32791.2,
+      "historical_latest_yield": 38763.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Malaysia||Soybeans": {
+      "rainfall": 2875.0,
+      "pesticides": 39406.5,
+      "temp": 27.21,
+      "historical_avg_yield": 3333.0,
+      "historical_latest_yield": 3333.0,
+      "latest_year": 1990,
+      "records": 1
+    },
+    "Malaysia||Sweet potatoes": {
+      "rainfall": 2875.0,
+      "pesticides": 39406.5,
+      "temp": 27.24,
+      "historical_avg_yield": 123377.1,
+      "historical_latest_yield": 166824.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Cassava": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 121102.0,
+      "historical_latest_yield": 155621.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Maize": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 16619.2,
+      "historical_latest_yield": 25927.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Potatoes": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 195653.9,
+      "historical_latest_yield": 193555.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Rice, paddy": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 22579.1,
+      "historical_latest_yield": 30009.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Sorghum": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 9157.1,
+      "historical_latest_yield": 11052.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Soybeans": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 13832.8,
+      "historical_latest_yield": 7219.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Sweet potatoes": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 120014.4,
+      "historical_latest_yield": 174581.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Wheat": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 24263.5,
+      "historical_latest_yield": 39754.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mali||Yams": {
+      "rainfall": 282.0,
+      "pesticides": 15.4,
+      "temp": 27.62,
+      "historical_avg_yield": 133591.9,
+      "historical_latest_yield": 206300.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Maize": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 7483.9,
+      "historical_latest_yield": 4731.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Potatoes": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 51207.1,
+      "historical_latest_yield": 62857.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Rice, paddy": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 41651.5,
+      "historical_latest_yield": 49522.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Sorghum": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 4673.9,
+      "historical_latest_yield": 4843.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Sweet potatoes": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 9947.9,
+      "historical_latest_yield": 10000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Wheat": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 16296.7,
+      "historical_latest_yield": 21172.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritania||Yams": {
+      "rainfall": 92.0,
+      "pesticides": 39.1,
+      "temp": 27.82,
+      "historical_avg_yield": 62906.0,
+      "historical_latest_yield": 61224.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritius||Cassava": {
+      "rainfall": 2041.0,
+      "pesticides": 636.9,
+      "temp": 24.19,
+      "historical_avg_yield": 144217.0,
+      "historical_latest_yield": 137027.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritius||Maize": {
+      "rainfall": 2041.0,
+      "pesticides": 636.9,
+      "temp": 24.19,
+      "historical_avg_yield": 62177.8,
+      "historical_latest_yield": 67957.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritius||Potatoes": {
+      "rainfall": 2041.0,
+      "pesticides": 636.9,
+      "temp": 24.19,
+      "historical_avg_yield": 211356.9,
+      "historical_latest_yield": 236026.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mauritius||Rice, paddy": {
+      "rainfall": 2041.0,
+      "pesticides": 731.5,
+      "temp": 24.31,
+      "historical_avg_yield": 36262.7,
+      "historical_latest_yield": 21250.0,
+      "latest_year": 2013,
+      "records": 9
+    },
+    "Mauritius||Sweet potatoes": {
+      "rainfall": 2041.0,
+      "pesticides": 636.9,
+      "temp": 24.19,
+      "historical_avg_yield": 119546.1,
+      "historical_latest_yield": 133049.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mexico||Cassava": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 117238.3,
+      "historical_latest_yield": 146398.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Maize": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 26770.7,
+      "historical_latest_yield": 31941.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Potatoes": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 228497.4,
+      "historical_latest_yield": 267752.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Rice, paddy": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 46103.2,
+      "historical_latest_yield": 54252.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Sorghum": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 33842.2,
+      "historical_latest_yield": 37350.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Soybeans": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 16411.6,
+      "historical_latest_yield": 15198.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Sweet potatoes": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 194676.8,
+      "historical_latest_yield": 183965.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Mexico||Wheat": {
+      "rainfall": 758.0,
+      "pesticides": 34468.9,
+      "temp": 20.18,
+      "historical_avg_yield": 47077.7,
+      "historical_latest_yield": 52934.0,
+      "latest_year": 2013,
+      "records": 160
+    },
+    "Montenegro||Maize": {
+      "rainfall": 241.0,
+      "pesticides": 33.3,
+      "temp": 11.5,
+      "historical_avg_yield": 36917.0,
+      "historical_latest_yield": 51775.0,
+      "latest_year": 2013,
+      "records": 8
+    },
+    "Montenegro||Potatoes": {
+      "rainfall": 241.0,
+      "pesticides": 33.3,
+      "temp": 11.5,
+      "historical_avg_yield": 136930.5,
+      "historical_latest_yield": 149004.0,
+      "latest_year": 2013,
+      "records": 8
+    },
+    "Montenegro||Wheat": {
+      "rainfall": 241.0,
+      "pesticides": 33.3,
+      "temp": 11.5,
+      "historical_avg_yield": 31790.0,
+      "historical_latest_yield": 34357.0,
+      "latest_year": 2013,
+      "records": 8
+    },
+    "Morocco||Maize": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 6925.2,
+      "historical_latest_yield": 6632.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Morocco||Potatoes": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 217065.7,
+      "historical_latest_yield": 363561.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Morocco||Rice, paddy": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 56930.2,
+      "historical_latest_yield": 75433.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Morocco||Sorghum": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 6594.7,
+      "historical_latest_yield": 10637.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Morocco||Soybeans": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 11357.6,
+      "historical_latest_yield": 10000.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Morocco||Sweet potatoes": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 169705.0,
+      "historical_latest_yield": 245134.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Morocco||Wheat": {
+      "rainfall": 346.0,
+      "pesticides": 13697.0,
+      "temp": 18.2,
+      "historical_avg_yield": 13443.6,
+      "historical_latest_yield": 21640.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Mozambique||Cassava": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 54159.9,
+      "historical_latest_yield": 46115.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mozambique||Maize": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 7955.0,
+      "historical_latest_yield": 6814.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mozambique||Potatoes": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 130880.9,
+      "historical_latest_yield": 135526.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mozambique||Rice, paddy": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 7158.0,
+      "historical_latest_yield": 2824.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mozambique||Sorghum": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 4830.3,
+      "historical_latest_yield": 3572.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mozambique||Sweet potatoes": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 85792.3,
+      "historical_latest_yield": 209796.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Mozambique||Wheat": {
+      "rainfall": 1032.0,
+      "pesticides": 102.3,
+      "temp": 21.89,
+      "historical_avg_yield": 12007.3,
+      "historical_latest_yield": 10951.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Namibia||Maize": {
+      "rainfall": 285.0,
+      "pesticides": 56.0,
+      "temp": 20.37,
+      "historical_avg_yield": 14051.7,
+      "historical_latest_yield": 18683.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Namibia||Potatoes": {
+      "rainfall": 285.0,
+      "pesticides": 56.0,
+      "temp": 20.37,
+      "historical_avg_yield": 119276.9,
+      "historical_latest_yield": 120727.0,
+      "latest_year": 2013,
+      "records": 13
+    },
+    "Namibia||Sorghum": {
+      "rainfall": 285.0,
+      "pesticides": 56.0,
+      "temp": 20.37,
+      "historical_avg_yield": 2684.3,
+      "historical_latest_yield": 2860.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Namibia||Wheat": {
+      "rainfall": 285.0,
+      "pesticides": 56.0,
+      "temp": 20.37,
+      "historical_avg_yield": 53475.9,
+      "historical_latest_yield": 62084.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nepal||Maize": {
+      "rainfall": 1500.0,
+      "pesticides": 122.0,
+      "temp": 15.36,
+      "historical_avg_yield": 18927.6,
+      "historical_latest_yield": 23528.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nepal||Potatoes": {
+      "rainfall": 1500.0,
+      "pesticides": 122.0,
+      "temp": 15.36,
+      "historical_avg_yield": 107458.7,
+      "historical_latest_yield": 136408.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nepal||Rice, paddy": {
+      "rainfall": 1500.0,
+      "pesticides": 122.0,
+      "temp": 15.36,
+      "historical_avg_yield": 26238.8,
+      "historical_latest_yield": 31709.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nepal||Soybeans": {
+      "rainfall": 1500.0,
+      "pesticides": 122.0,
+      "temp": 15.36,
+      "historical_avg_yield": 8006.3,
+      "historical_latest_yield": 11719.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nepal||Wheat": {
+      "rainfall": 1500.0,
+      "pesticides": 122.0,
+      "temp": 15.36,
+      "historical_avg_yield": 18225.6,
+      "historical_latest_yield": 22902.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Netherlands||Maize": {
+      "rainfall": 778.0,
+      "pesticides": 10568.0,
+      "temp": 10.33,
+      "historical_avg_yield": 95932.0,
+      "historical_latest_yield": 119446.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Netherlands||Potatoes": {
+      "rainfall": 778.0,
+      "pesticides": 10568.0,
+      "temp": 10.33,
+      "historical_avg_yield": 433548.9,
+      "historical_latest_yield": 422075.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Netherlands||Wheat": {
+      "rainfall": 778.0,
+      "pesticides": 10568.0,
+      "temp": 10.33,
+      "historical_avg_yield": 82972.7,
+      "historical_latest_yield": 87412.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "New Zealand||Maize": {
+      "rainfall": 1732.0,
+      "pesticides": 3904.0,
+      "temp": 13.28,
+      "historical_avg_yield": 102581.0,
+      "historical_latest_yield": 108209.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "New Zealand||Potatoes": {
+      "rainfall": 1732.0,
+      "pesticides": 3904.0,
+      "temp": 13.28,
+      "historical_avg_yield": 436177.8,
+      "historical_latest_yield": 482926.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "New Zealand||Sweet potatoes": {
+      "rainfall": 1732.0,
+      "pesticides": 3904.0,
+      "temp": 13.28,
+      "historical_avg_yield": 162231.6,
+      "historical_latest_yield": 113617.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "New Zealand||Wheat": {
+      "rainfall": 1732.0,
+      "pesticides": 3904.0,
+      "temp": 13.28,
+      "historical_avg_yield": 66736.9,
+      "historical_latest_yield": 91053.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Cassava": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 100348.5,
+      "historical_latest_yield": 78931.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Maize": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 12916.7,
+      "historical_latest_yield": 11809.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Plantains and others": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 100490.5,
+      "historical_latest_yield": 110413.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Potatoes": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 141925.1,
+      "historical_latest_yield": 170847.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Rice, paddy": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 36299.8,
+      "historical_latest_yield": 49680.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Sorghum": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 18293.0,
+      "historical_latest_yield": 18259.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Soybeans": {
+      "rainfall": 2280.0,
+      "pesticides": 4373.1,
+      "temp": 27.05,
+      "historical_avg_yield": 19905.0,
+      "historical_latest_yield": 21034.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Nicaragua||Yams": {
+      "rainfall": 2280.0,
+      "pesticides": 4393.5,
+      "temp": 27.11,
+      "historical_avg_yield": 132959.8,
+      "historical_latest_yield": 133333.0,
+      "latest_year": 2013,
+      "records": 22
+    },
+    "Niger||Cassava": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 154497.7,
+      "historical_latest_yield": 199719.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Niger||Maize": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 10294.7,
+      "historical_latest_yield": 12326.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Niger||Potatoes": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 162372.5,
+      "historical_latest_yield": 256815.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Niger||Rice, paddy": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 35602.0,
+      "historical_latest_yield": 62834.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Niger||Sorghum": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 2592.9,
+      "historical_latest_yield": 3703.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Niger||Sweet potatoes": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 148894.0,
+      "historical_latest_yield": 211608.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Niger||Wheat": {
+      "rainfall": 151.0,
+      "pesticides": 29.4,
+      "temp": 29.71,
+      "historical_avg_yield": 21238.7,
+      "historical_latest_yield": 30090.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Norway||Potatoes": {
+      "rainfall": 1414.0,
+      "pesticides": 762.0,
+      "temp": 3.57,
+      "historical_avg_yield": 249091.7,
+      "historical_latest_yield": 251702.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Norway||Wheat": {
+      "rainfall": 1414.0,
+      "pesticides": 762.0,
+      "temp": 3.57,
+      "historical_avg_yield": 43138.9,
+      "historical_latest_yield": 38841.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Pakistan||Maize": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 24374.9,
+      "historical_latest_yield": 42313.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Pakistan||Potatoes": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 159274.2,
+      "historical_latest_yield": 218059.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Pakistan||Rice, paddy": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 30052.4,
+      "historical_latest_yield": 37528.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Pakistan||Sorghum": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 6056.0,
+      "historical_latest_yield": 5987.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Pakistan||Soybeans": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 9276.0,
+      "historical_latest_yield": 7222.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Pakistan||Sweet potatoes": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 104771.1,
+      "historical_latest_yield": 88711.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Pakistan||Wheat": {
+      "rainfall": 494.0,
+      "pesticides": 6183.0,
+      "temp": 25.66,
+      "historical_avg_yield": 23187.8,
+      "historical_latest_yield": 27957.0,
+      "latest_year": 2013,
+      "records": 138
+    },
+    "Papua New Guinea||Cassava": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 103595.0,
+      "historical_latest_yield": 98663.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Papua New Guinea||Maize": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 45631.1,
+      "historical_latest_yield": 54545.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Papua New Guinea||Potatoes": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 46000.3,
+      "historical_latest_yield": 61538.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Papua New Guinea||Rice, paddy": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 18968.7,
+      "historical_latest_yield": 20549.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Papua New Guinea||Sorghum": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 31806.4,
+      "historical_latest_yield": 39020.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Papua New Guinea||Sweet potatoes": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 47996.0,
+      "historical_latest_yield": 50887.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Papua New Guinea||Yams": {
+      "rainfall": 3142.0,
+      "pesticides": 105.0,
+      "temp": 25.27,
+      "historical_avg_yield": 172521.2,
+      "historical_latest_yield": 175000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Cassava": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 110130.8,
+      "historical_latest_yield": 121025.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Maize": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 25348.0,
+      "historical_latest_yield": 32686.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Plantains and others": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 120999.7,
+      "historical_latest_yield": 128177.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Potatoes": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 112333.3,
+      "historical_latest_yield": 144125.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Rice, paddy": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 64243.5,
+      "historical_latest_yield": 77112.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Sorghum": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 34703.0,
+      "historical_latest_yield": 38171.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Soybeans": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 16006.0,
+      "historical_latest_yield": 17893.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Sweet potatoes": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 164159.2,
+      "historical_latest_yield": 183363.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Peru||Wheat": {
+      "rainfall": 1738.0,
+      "pesticides": 8322.9,
+      "temp": 17.26,
+      "historical_avg_yield": 13029.1,
+      "historical_latest_yield": 14976.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Poland||Maize": {
+      "rainfall": 600.0,
+      "pesticides": 9501.0,
+      "temp": 8.5,
+      "historical_avg_yield": 56112.7,
+      "historical_latest_yield": 65761.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Poland||Potatoes": {
+      "rainfall": 600.0,
+      "pesticides": 9501.0,
+      "temp": 8.5,
+      "historical_avg_yield": 186072.7,
+      "historical_latest_yield": 210624.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Poland||Soybeans": {
+      "rainfall": 600.0,
+      "pesticides": 18721.0,
+      "temp": 8.5,
+      "historical_avg_yield": 14773.3,
+      "historical_latest_yield": 17076.0,
+      "latest_year": 2012,
+      "records": 9
+    },
+    "Poland||Wheat": {
+      "rainfall": 600.0,
+      "pesticides": 9501.0,
+      "temp": 8.5,
+      "historical_avg_yield": 37456.0,
+      "historical_latest_yield": 44367.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Portugal||Maize": {
+      "rainfall": 854.0,
+      "pesticides": 13984.9,
+      "temp": 16.24,
+      "historical_avg_yield": 54824.8,
+      "historical_latest_yield": 83149.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Portugal||Potatoes": {
+      "rainfall": 854.0,
+      "pesticides": 13984.9,
+      "temp": 16.24,
+      "historical_avg_yield": 150131.7,
+      "historical_latest_yield": 182243.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Portugal||Rice, paddy": {
+      "rainfall": 854.0,
+      "pesticides": 13984.9,
+      "temp": 16.24,
+      "historical_avg_yield": 56913.9,
+      "historical_latest_yield": 59699.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Portugal||Sweet potatoes": {
+      "rainfall": 854.0,
+      "pesticides": 13984.9,
+      "temp": 16.24,
+      "historical_avg_yield": 112087.0,
+      "historical_latest_yield": 224367.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Portugal||Wheat": {
+      "rainfall": 854.0,
+      "pesticides": 13984.9,
+      "temp": 16.24,
+      "historical_avg_yield": 15443.0,
+      "historical_latest_yield": 17635.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Portugal||Yams": {
+      "rainfall": 854.0,
+      "pesticides": 13984.9,
+      "temp": 16.24,
+      "historical_avg_yield": 139049.5,
+      "historical_latest_yield": 169492.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Qatar||Maize": {
+      "rainfall": 74.0,
+      "pesticides": 68.0,
+      "temp": 28.12,
+      "historical_avg_yield": 136593.0,
+      "historical_latest_yield": 124845.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Qatar||Potatoes": {
+      "rainfall": 74.0,
+      "pesticides": 68.0,
+      "temp": 28.12,
+      "historical_avg_yield": 100813.7,
+      "historical_latest_yield": 109298.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Qatar||Wheat": {
+      "rainfall": 74.0,
+      "pesticides": 68.0,
+      "temp": 28.12,
+      "historical_avg_yield": 23272.7,
+      "historical_latest_yield": 22632.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Romania||Maize": {
+      "rainfall": 637.0,
+      "pesticides": 7875.7,
+      "temp": 11.9,
+      "historical_avg_yield": 32717.8,
+      "historical_latest_yield": 44941.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Romania||Potatoes": {
+      "rainfall": 637.0,
+      "pesticides": 7875.7,
+      "temp": 11.9,
+      "historical_avg_yield": 134131.3,
+      "historical_latest_yield": 158462.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Romania||Rice, paddy": {
+      "rainfall": 637.0,
+      "pesticides": 7875.7,
+      "temp": 11.9,
+      "historical_avg_yield": 33180.6,
+      "historical_latest_yield": 47194.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Romania||Sorghum": {
+      "rainfall": 637.0,
+      "pesticides": 7875.7,
+      "temp": 11.9,
+      "historical_avg_yield": 17089.9,
+      "historical_latest_yield": 23726.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Romania||Soybeans": {
+      "rainfall": 637.0,
+      "pesticides": 7875.7,
+      "temp": 11.9,
+      "historical_avg_yield": 16747.3,
+      "historical_latest_yield": 22242.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Romania||Wheat": {
+      "rainfall": 637.0,
+      "pesticides": 7875.7,
+      "temp": 11.9,
+      "historical_avg_yield": 27270.3,
+      "historical_latest_yield": 34786.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Cassava": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 63080.9,
+      "historical_latest_yield": 157657.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Maize": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 12884.3,
+      "historical_latest_yield": 22845.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Potatoes": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 85344.0,
+      "historical_latest_yield": 136056.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Rice, paddy": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 36061.0,
+      "historical_latest_yield": 53362.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Sorghum": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 10969.5,
+      "historical_latest_yield": 14433.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Soybeans": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 6664.9,
+      "historical_latest_yield": 6755.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Sweet potatoes": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 59755.8,
+      "historical_latest_yield": 96163.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Wheat": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 11635.3,
+      "historical_latest_yield": 19924.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Rwanda||Yams": {
+      "rainfall": 1212.0,
+      "pesticides": 181.6,
+      "temp": 19.6,
+      "historical_avg_yield": 50171.7,
+      "historical_latest_yield": 154700.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Saudi Arabia||Maize": {
+      "rainfall": 59.0,
+      "pesticides": 3194.5,
+      "temp": 26.45,
+      "historical_avg_yield": 37936.1,
+      "historical_latest_yield": 61024.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Saudi Arabia||Potatoes": {
+      "rainfall": 59.0,
+      "pesticides": 3194.5,
+      "temp": 26.45,
+      "historical_avg_yield": 223336.7,
+      "historical_latest_yield": 256547.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Saudi Arabia||Sorghum": {
+      "rainfall": 59.0,
+      "pesticides": 3194.5,
+      "temp": 26.45,
+      "historical_avg_yield": 17502.8,
+      "historical_latest_yield": 26199.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Saudi Arabia||Wheat": {
+      "rainfall": 59.0,
+      "pesticides": 3194.5,
+      "temp": 26.45,
+      "historical_avg_yield": 51048.0,
+      "historical_latest_yield": 64333.0,
+      "latest_year": 2013,
+      "records": 46
+    },
+    "Senegal||Cassava": {
+      "rainfall": 686.0,
+      "pesticides": 465.9,
+      "temp": 25.34,
+      "historical_avg_yield": 52711.0,
+      "historical_latest_yield": 69978.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Senegal||Maize": {
+      "rainfall": 686.0,
+      "pesticides": 465.9,
+      "temp": 25.34,
+      "historical_avg_yield": 13500.4,
+      "historical_latest_yield": 14428.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Senegal||Potatoes": {
+      "rainfall": 686.0,
+      "pesticides": 465.9,
+      "temp": 25.34,
+      "historical_avg_yield": 180499.6,
+      "historical_latest_yield": 225885.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Senegal||Rice, paddy": {
+      "rainfall": 686.0,
+      "pesticides": 465.9,
+      "temp": 25.34,
+      "historical_avg_yield": 27638.5,
+      "historical_latest_yield": 40181.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Senegal||Sorghum": {
+      "rainfall": 686.0,
+      "pesticides": 465.9,
+      "temp": 25.34,
+      "historical_avg_yield": 8159.2,
+      "historical_latest_yield": 8458.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Senegal||Sweet potatoes": {
+      "rainfall": 686.0,
+      "pesticides": 465.9,
+      "temp": 25.34,
+      "historical_avg_yield": 167172.9,
+      "historical_latest_yield": 352871.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Slovenia||Maize": {
+      "rainfall": 1162.0,
+      "pesticides": 1155.2,
+      "temp": 10.74,
+      "historical_avg_yield": 67803.7,
+      "historical_latest_yield": 54145.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Slovenia||Potatoes": {
+      "rainfall": 1162.0,
+      "pesticides": 1155.2,
+      "temp": 10.74,
+      "historical_avg_yield": 206901.5,
+      "historical_latest_yield": 187950.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Slovenia||Soybeans": {
+      "rainfall": 1162.0,
+      "pesticides": 1155.2,
+      "temp": 10.74,
+      "historical_avg_yield": 23826.2,
+      "historical_latest_yield": 16655.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Slovenia||Wheat": {
+      "rainfall": 1162.0,
+      "pesticides": 1155.2,
+      "temp": 10.74,
+      "historical_avg_yield": 44183.5,
+      "historical_latest_yield": 43528.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "South Africa||Maize": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 30286.5,
+      "historical_latest_yield": 42466.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "South Africa||Potatoes": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 297195.4,
+      "historical_latest_yield": 353546.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "South Africa||Rice, paddy": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 23572.2,
+      "historical_latest_yield": 26087.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "South Africa||Sorghum": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 24927.2,
+      "historical_latest_yield": 23507.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "South Africa||Soybeans": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 15312.7,
+      "historical_latest_yield": 15189.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "South Africa||Sweet potatoes": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 33916.0,
+      "historical_latest_yield": 29812.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "South Africa||Wheat": {
+      "rainfall": 495.0,
+      "pesticides": 26857.0,
+      "temp": 18.91,
+      "historical_avg_yield": 24063.1,
+      "historical_latest_yield": 36993.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Maize": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 90769.5,
+      "historical_latest_yield": 110445.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Potatoes": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 251421.7,
+      "historical_latest_yield": 309367.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Rice, paddy": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 70279.6,
+      "historical_latest_yield": 77902.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Sorghum": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 43681.4,
+      "historical_latest_yield": 50111.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Soybeans": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 23540.1,
+      "historical_latest_yield": 28000.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Sweet potatoes": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 171546.7,
+      "historical_latest_yield": 161919.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Spain||Wheat": {
+      "rainfall": 636.0,
+      "pesticides": 39043.0,
+      "temp": 16.97,
+      "historical_avg_yield": 26638.3,
+      "historical_latest_yield": 36447.0,
+      "latest_year": 2013,
+      "records": 69
+    },
+    "Sri Lanka||Cassava": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 97065.3,
+      "historical_latest_yield": 126527.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Maize": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 16195.5,
+      "historical_latest_yield": 30868.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Plantains and others": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 119601.4,
+      "historical_latest_yield": 114222.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Potatoes": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 129560.0,
+      "historical_latest_yield": 153210.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Rice, paddy": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 34527.7,
+      "historical_latest_yield": 38897.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Sorghum": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 9177.5,
+      "historical_latest_yield": 14227.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Soybeans": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 12745.8,
+      "historical_latest_yield": 16955.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sri Lanka||Sweet potatoes": {
+      "rainfall": 1712.0,
+      "pesticides": 1654.4,
+      "temp": 26.59,
+      "historical_avg_yield": 68854.4,
+      "historical_latest_yield": 93002.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sudan||Maize": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 16315.5,
+      "historical_latest_yield": 15997.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Sudan||Potatoes": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 166666.0,
+      "historical_latest_yield": 166669.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Sudan||Rice, paddy": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 32403.0,
+      "historical_latest_yield": 33060.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Sudan||Sorghum": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 5935.5,
+      "historical_latest_yield": 6390.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Sudan||Sweet potatoes": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 213956.0,
+      "historical_latest_yield": 213626.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Sudan||Wheat": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 18415.5,
+      "historical_latest_yield": 19534.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Sudan||Yams": {
+      "rainfall": 1712.0,
+      "pesticides": 2469.5,
+      "temp": 28.4,
+      "historical_avg_yield": 20395.0,
+      "historical_latest_yield": 21053.0,
+      "latest_year": 2013,
+      "records": 4
+    },
+    "Suriname||Cassava": {
+      "rainfall": 2331.0,
+      "pesticides": 537.5,
+      "temp": 27.19,
+      "historical_avg_yield": 191282.5,
+      "historical_latest_yield": 298608.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Suriname||Maize": {
+      "rainfall": 2331.0,
+      "pesticides": 537.5,
+      "temp": 27.19,
+      "historical_avg_yield": 21726.8,
+      "historical_latest_yield": 24737.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Suriname||Plantains and others": {
+      "rainfall": 2331.0,
+      "pesticides": 537.5,
+      "temp": 27.19,
+      "historical_avg_yield": 253966.9,
+      "historical_latest_yield": 307428.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Suriname||Rice, paddy": {
+      "rainfall": 2331.0,
+      "pesticides": 537.5,
+      "temp": 27.19,
+      "historical_avg_yield": 39194.2,
+      "historical_latest_yield": 44965.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Suriname||Soybeans": {
+      "rainfall": 2331.0,
+      "pesticides": 537.5,
+      "temp": 27.19,
+      "historical_avg_yield": 9039.9,
+      "historical_latest_yield": 10000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Suriname||Sweet potatoes": {
+      "rainfall": 2331.0,
+      "pesticides": 537.5,
+      "temp": 27.19,
+      "historical_avg_yield": 127679.7,
+      "historical_latest_yield": 169487.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sweden||Potatoes": {
+      "rainfall": 624.0,
+      "pesticides": 1789.0,
+      "temp": 7.54,
+      "historical_avg_yield": 315884.0,
+      "historical_latest_yield": 337563.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Sweden||Wheat": {
+      "rainfall": 624.0,
+      "pesticides": 1789.0,
+      "temp": 7.54,
+      "historical_avg_yield": 58927.0,
+      "historical_latest_yield": 57792.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Switzerland||Maize": {
+      "rainfall": 1537.0,
+      "pesticides": 1922.5,
+      "temp": 7.96,
+      "historical_avg_yield": 92781.0,
+      "historical_latest_yield": 100837.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Switzerland||Potatoes": {
+      "rainfall": 1537.0,
+      "pesticides": 1922.5,
+      "temp": 7.96,
+      "historical_avg_yield": 400808.9,
+      "historical_latest_yield": 325935.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Switzerland||Soybeans": {
+      "rainfall": 1537.0,
+      "pesticides": 1922.5,
+      "temp": 7.96,
+      "historical_avg_yield": 27770.9,
+      "historical_latest_yield": 25252.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Switzerland||Wheat": {
+      "rainfall": 1537.0,
+      "pesticides": 1922.5,
+      "temp": 7.96,
+      "historical_avg_yield": 58480.3,
+      "historical_latest_yield": 53834.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Tajikistan||Maize": {
+      "rainfall": 691.0,
+      "pesticides": 264.6,
+      "temp": 8.61,
+      "historical_avg_yield": 55346.4,
+      "historical_latest_yield": 124827.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Tajikistan||Potatoes": {
+      "rainfall": 691.0,
+      "pesticides": 264.6,
+      "temp": 8.61,
+      "historical_avg_yield": 176549.2,
+      "historical_latest_yield": 251396.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Tajikistan||Rice, paddy": {
+      "rainfall": 691.0,
+      "pesticides": 264.6,
+      "temp": 8.61,
+      "historical_avg_yield": 34515.0,
+      "historical_latest_yield": 66592.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Tajikistan||Sorghum": {
+      "rainfall": 691.0,
+      "pesticides": 264.6,
+      "temp": 8.61,
+      "historical_avg_yield": 15079.3,
+      "historical_latest_yield": 34000.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Tajikistan||Soybeans": {
+      "rainfall": 691.0,
+      "pesticides": 321.2,
+      "temp": 8.56,
+      "historical_avg_yield": 941.8,
+      "historical_latest_yield": 3273.0,
+      "latest_year": 2013,
+      "records": 20
+    },
+    "Tajikistan||Wheat": {
+      "rainfall": 691.0,
+      "pesticides": 264.6,
+      "temp": 8.61,
+      "historical_avg_yield": 17385.0,
+      "historical_latest_yield": 29735.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Thailand||Cassava": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 174053.9,
+      "historical_latest_yield": 218232.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Thailand||Maize": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 35895.2,
+      "historical_latest_yield": 42242.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Thailand||Potatoes": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 138160.2,
+      "historical_latest_yield": 150014.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Thailand||Rice, paddy": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 26761.2,
+      "historical_latest_yield": 31463.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Thailand||Sorghum": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 16475.0,
+      "historical_latest_yield": 19061.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Thailand||Soybeans": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 14660.5,
+      "historical_latest_yield": 17308.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Thailand||Wheat": {
+      "rainfall": 1622.0,
+      "pesticides": 24062.0,
+      "temp": 27.8,
+      "historical_avg_yield": 7547.0,
+      "historical_latest_yield": 12500.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Tunisia||Potatoes": {
+      "rainfall": 207.0,
+      "pesticides": 746.8,
+      "temp": 19.64,
+      "historical_avg_yield": 141656.3,
+      "historical_latest_yield": 160417.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Tunisia||Sorghum": {
+      "rainfall": 207.0,
+      "pesticides": 746.8,
+      "temp": 19.64,
+      "historical_avg_yield": 4378.6,
+      "historical_latest_yield": 5106.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Tunisia||Wheat": {
+      "rainfall": 207.0,
+      "pesticides": 746.8,
+      "temp": 19.64,
+      "historical_avg_yield": 15888.9,
+      "historical_latest_yield": 14614.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Turkey||Maize": {
+      "rainfall": 593.0,
+      "pesticides": 30286.0,
+      "temp": 14.29,
+      "historical_avg_yield": 54299.3,
+      "historical_latest_yield": 89499.0,
+      "latest_year": 2013,
+      "records": 115
+    },
+    "Turkey||Potatoes": {
+      "rainfall": 593.0,
+      "pesticides": 30286.0,
+      "temp": 14.29,
+      "historical_avg_yield": 265486.6,
+      "historical_latest_yield": 315329.0,
+      "latest_year": 2013,
+      "records": 115
+    },
+    "Turkey||Rice, paddy": {
+      "rainfall": 593.0,
+      "pesticides": 30286.0,
+      "temp": 14.29,
+      "historical_avg_yield": 63198.3,
+      "historical_latest_yield": 81380.0,
+      "latest_year": 2013,
+      "records": 115
+    },
+    "Turkey||Sorghum": {
+      "rainfall": 593.0,
+      "pesticides": 38997.3,
+      "temp": 14.93,
+      "historical_avg_yield": 42970.4,
+      "historical_latest_yield": 26544.0,
+      "latest_year": 2013,
+      "records": 50
+    },
+    "Turkey||Soybeans": {
+      "rainfall": 593.0,
+      "pesticides": 30286.0,
+      "temp": 14.29,
+      "historical_avg_yield": 30388.3,
+      "historical_latest_yield": 41609.0,
+      "latest_year": 2013,
+      "records": 115
+    },
+    "Turkey||Wheat": {
+      "rainfall": 593.0,
+      "pesticides": 30286.0,
+      "temp": 14.29,
+      "historical_avg_yield": 22413.8,
+      "historical_latest_yield": 28451.0,
+      "latest_year": 2013,
+      "records": 115
+    },
+    "Uganda||Cassava": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 90037.0,
+      "historical_latest_yield": 35006.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Maize": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 17661.8,
+      "historical_latest_yield": 24949.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Plantains and others": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 54632.0,
+      "historical_latest_yield": 45000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Potatoes": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 64747.8,
+      "historical_latest_yield": 45013.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Rice, paddy": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 16247.6,
+      "historical_latest_yield": 23011.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Sorghum": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 13227.0,
+      "historical_latest_yield": 8016.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Soybeans": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 9812.0,
+      "historical_latest_yield": 5000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Sweet potatoes": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 42102.7,
+      "historical_latest_yield": 40059.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uganda||Wheat": {
+      "rainfall": 1180.0,
+      "pesticides": 88.0,
+      "temp": 23.75,
+      "historical_avg_yield": 17371.9,
+      "historical_latest_yield": 14286.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Ukraine||Maize": {
+      "rainfall": 565.0,
+      "pesticides": 42129.3,
+      "temp": 8.42,
+      "historical_avg_yield": 37687.4,
+      "historical_latest_yield": 64119.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Ukraine||Potatoes": {
+      "rainfall": 565.0,
+      "pesticides": 42129.3,
+      "temp": 8.42,
+      "historical_avg_yield": 125038.9,
+      "historical_latest_yield": 159664.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Ukraine||Rice, paddy": {
+      "rainfall": 565.0,
+      "pesticides": 42129.3,
+      "temp": 8.42,
+      "historical_avg_yield": 42514.4,
+      "historical_latest_yield": 59938.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Ukraine||Sorghum": {
+      "rainfall": 565.0,
+      "pesticides": 42129.3,
+      "temp": 8.42,
+      "historical_avg_yield": 14537.1,
+      "historical_latest_yield": 27409.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Ukraine||Soybeans": {
+      "rainfall": 565.0,
+      "pesticides": 42129.3,
+      "temp": 8.42,
+      "historical_avg_yield": 12932.4,
+      "historical_latest_yield": 20535.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "Ukraine||Wheat": {
+      "rainfall": 565.0,
+      "pesticides": 42129.3,
+      "temp": 8.42,
+      "historical_avg_yield": 29047.0,
+      "historical_latest_yield": 33931.0,
+      "latest_year": 2013,
+      "records": 21
+    },
+    "United Kingdom||Potatoes": {
+      "rainfall": 1220.0,
+      "pesticides": 31077.0,
+      "temp": 9.59,
+      "historical_avg_yield": 406131.7,
+      "historical_latest_yield": 408993.0,
+      "latest_year": 2013,
+      "records": 92
+    },
+    "United Kingdom||Wheat": {
+      "rainfall": 1220.0,
+      "pesticides": 31077.0,
+      "temp": 9.59,
+      "historical_avg_yield": 75781.3,
+      "historical_latest_yield": 73838.0,
+      "latest_year": 2013,
+      "records": 92
+    },
+    "Uruguay||Maize": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 34036.1,
+      "historical_latest_yield": 56309.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uruguay||Potatoes": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 146737.0,
+      "historical_latest_yield": 224434.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uruguay||Rice, paddy": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 64656.4,
+      "historical_latest_yield": 78812.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uruguay||Sorghum": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 35138.4,
+      "historical_latest_yield": 42653.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uruguay||Soybeans": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 19009.9,
+      "historical_latest_yield": 26333.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uruguay||Sweet potatoes": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 90351.5,
+      "historical_latest_yield": 93902.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Uruguay||Wheat": {
+      "rainfall": 1300.0,
+      "pesticides": 4433.0,
+      "temp": 16.96,
+      "historical_avg_yield": 24845.5,
+      "historical_latest_yield": 33177.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Cassava": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 58763.7,
+      "historical_latest_yield": 58248.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Maize": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 18662.4,
+      "historical_latest_yield": 25382.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Potatoes": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 115800.7,
+      "historical_latest_yield": 158337.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Rice, paddy": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 12149.9,
+      "historical_latest_yield": 11617.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Sorghum": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 6809.6,
+      "historical_latest_yield": 6478.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Soybeans": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 14512.7,
+      "historical_latest_yield": 20909.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Sweet potatoes": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 28857.5,
+      "historical_latest_yield": 38873.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zambia||Wheat": {
+      "rainfall": 1020.0,
+      "pesticides": 1670.0,
+      "temp": 20.9,
+      "historical_avg_yield": 59848.3,
+      "historical_latest_yield": 65435.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Cassava": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 42645.6,
+      "historical_latest_yield": 46000.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Maize": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 9606.1,
+      "historical_latest_yield": 7449.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Potatoes": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 160965.4,
+      "historical_latest_yield": 165714.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Rice, paddy": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 22655.0,
+      "historical_latest_yield": 22581.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Sorghum": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 3865.0,
+      "historical_latest_yield": 3066.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Soybeans": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 17265.7,
+      "historical_latest_yield": 13142.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Sweet potatoes": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 21368.5,
+      "historical_latest_yield": 22222.0,
+      "latest_year": 2013,
+      "records": 23
+    },
+    "Zimbabwe||Wheat": {
+      "rainfall": 657.0,
+      "pesticides": 3094.1,
+      "temp": 20.75,
+      "historical_avg_yield": 43743.0,
+      "historical_latest_yield": 22888.0,
+      "latest_year": 2013,
+      "records": 23
+    }
+  },
+  "area_crops": {
+    "Albania": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Algeria": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Angola": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Argentina": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Armenia": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Australia": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Austria": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Azerbaijan": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Bahamas": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Sweet potatoes"
+    ],
+    "Bahrain": [
+      "Potatoes",
+      "Sweet potatoes"
+    ],
+    "Bangladesh": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Belarus": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Belgium": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Botswana": [
+      "Maize",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Brazil": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Bulgaria": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Burkina Faso": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Burundi": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Cameroon": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Canada": [
+      "Maize",
+      "Potatoes",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Central African Republic": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Yams"
+    ],
+    "Chile": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Colombia": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat",
+      "Yams"
+    ],
+    "Croatia": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Denmark": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Dominican Republic": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Ecuador": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Egypt": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "El Salvador": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes"
+    ],
+    "Eritrea": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Estonia": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "Finland": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "France": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Germany": [
+      "Maize",
+      "Potatoes",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Ghana": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Greece": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Guatemala": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Guinea": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Guyana": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Rice, paddy",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Haiti": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Honduras": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Hungary": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "India": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Indonesia": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Soybeans",
+      "Sweet potatoes"
+    ],
+    "Iraq": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Ireland": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "Italy": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Jamaica": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Japan": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Kazakhstan": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Kenya": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Latvia": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "Lebanon": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Lesotho": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Libya": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Lithuania": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Madagascar": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Malawi": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Malaysia": [
+      "Cassava",
+      "Maize",
+      "Rice, paddy",
+      "Soybeans",
+      "Sweet potatoes"
+    ],
+    "Mali": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Mauritania": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Mauritius": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sweet potatoes"
+    ],
+    "Mexico": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Montenegro": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Morocco": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Mozambique": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Namibia": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Nepal": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Netherlands": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "New Zealand": [
+      "Maize",
+      "Potatoes",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Nicaragua": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Yams"
+    ],
+    "Niger": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Norway": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "Pakistan": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Papua New Guinea": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Yams"
+    ],
+    "Peru": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Poland": [
+      "Maize",
+      "Potatoes",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Portugal": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Qatar": [
+      "Maize",
+      "Potatoes",
+      "Wheat"
+    ],
+    "Romania": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Rwanda": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Saudi Arabia": [
+      "Maize",
+      "Potatoes",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Senegal": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes"
+    ],
+    "Slovenia": [
+      "Maize",
+      "Potatoes",
+      "Soybeans",
+      "Wheat"
+    ],
+    "South Africa": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Spain": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Sri Lanka": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes"
+    ],
+    "Sudan": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Sweet potatoes",
+      "Wheat",
+      "Yams"
+    ],
+    "Suriname": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Rice, paddy",
+      "Soybeans",
+      "Sweet potatoes"
+    ],
+    "Sweden": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "Switzerland": [
+      "Maize",
+      "Potatoes",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Tajikistan": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Thailand": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Tunisia": [
+      "Potatoes",
+      "Sorghum",
+      "Wheat"
+    ],
+    "Turkey": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "Uganda": [
+      "Cassava",
+      "Maize",
+      "Plantains and others",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Ukraine": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Wheat"
+    ],
+    "United Kingdom": [
+      "Potatoes",
+      "Wheat"
+    ],
+    "Uruguay": [
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Zambia": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ],
+    "Zimbabwe": [
+      "Cassava",
+      "Maize",
+      "Potatoes",
+      "Rice, paddy",
+      "Sorghum",
+      "Soybeans",
+      "Sweet potatoes",
+      "Wheat"
+    ]
+  },
+  "feature_ranges": {
+    "Year": {
+      "min": 1990,
+      "max": 2013,
+      "median": 2001
+    },
+    "average_rain_fall_mm_per_year": {
+      "min": 51.0,
+      "max": 3240.0,
+      "median": 1083.0
+    },
+    "pesticides_tonnes": {
+      "min": 0.04,
+      "max": 367778.0,
+      "median": 15373.0
+    },
+    "avg_temp": {
+      "min": 1.3,
+      "max": 30.65,
+      "median": 21.42
+    }
+  }
+}

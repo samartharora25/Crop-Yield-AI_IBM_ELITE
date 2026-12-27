@@ -1,16 +1,1331 @@
 {
-  "model_type": "Random Forest",
+  "model_type": "Extra Trees",
+  "dataset": "yield_df.csv (FAO / Kaggle Crop Yield Prediction Dataset)",
+  "trained_at": "2026-12-27T21:57:32.067774+00:00",
+  "target": "hg/ha_yield",
+  "target_unit": "hg/ha",
   "feature_names": [
-    "Domain",
     "Area",
-    "Element",
     "Item",
     "Year",
-    "Unit"
+    "average_rain_fall_mm_per_year",
+    "pesticides_tonnes",
+    "avg_temp"
   ],
+  "dataset_summary": {
+    "raw_rows": 28242,
+    "deduplicated_rows": 25932,
+    "duplicates_removed": 2310,
+    "train_rows": 20745,
+    "test_rows": 5187,
+    "countries": 101,
+    "crops": 10,
+    "year_min": 1990,
+    "year_max": 2013,
+    "years_covered": 23
+  },
   "performance_metrics": {
-    "R2_score": 0.9990472198806187,
-    "RMSE": 4094.669849482241,
-    "MAE": 1146.0347377011512
-  }
+    "R2_score": 0.9892,
+    "RMSE": 8812.94,
+    "MAE": 3388.46,
+    "MAPE": 0.084,
+    "within_10_pct_accuracy": 0.8059,
+    "within_20_pct_accuracy": 0.9073,
+    "cv_r2_mean": 0.9878,
+    "cv_r2_std": 0.0009
+  },
+  "classification_metrics": {
+    "method": "Per-crop yield tertiles (Low / Medium / High) fitted strictly on training data",
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "accuracy": 0.9287,
+    "precision": 0.9293,
+    "recall": 0.9287,
+    "f1_score": 0.9289,
+    "precision_macro": 0.9298,
+    "recall_macro": 0.9289,
+    "f1_macro": 0.9292,
+    "per_class": [
+      {
+        "label": "Low",
+        "precision": 0.9513,
+        "recall": 0.9235,
+        "f1": 0.9372,
+        "support": 1713
+      },
+      {
+        "label": "Medium",
+        "precision": 0.885,
+        "recall": 0.9116,
+        "f1": 0.8981,
+        "support": 1764
+      },
+      {
+        "label": "High",
+        "precision": 0.9531,
+        "recall": 0.9515,
+        "f1": 0.9523,
+        "support": 1710
+      }
+    ],
+    "confusion_matrix": [
+      [
+        1582,
+        129,
+        2
+      ],
+      [
+        78,
+        1608,
+        78
+      ],
+      [
+        3,
+        80,
+        1627
+      ]
+    ]
+  },
+  "tier_thresholds": {
+    "Cassava": [
+      100000.0,
+      146398.0
+    ],
+    "Maize": [
+      19432.67,
+      40792.0
+    ],
+    "Plantains and others": [
+      71621.0,
+      111141.0
+    ],
+    "Potatoes": [
+      152748.0,
+      224367.0
+    ],
+    "Rice, paddy": [
+      29805.0,
+      45739.0
+    ],
+    "Sorghum": [
+      8803.0,
+      21697.0
+    ],
+    "Soybeans": [
+      12023.0,
+      20000.0
+    ],
+    "Sweet potatoes": [
+      85962.0,
+      123289.0
+    ],
+    "Wheat": [
+      20773.67,
+      30016.0
+    ],
+    "Yams": [
+      91353.0,
+      111590.0
+    ]
+  },
+  "model_comparison": [
+    {
+      "name": "Extra Trees",
+      "cv_r2_mean": 0.9878,
+      "cv_r2_std": 0.0009,
+      "R2_score": 0.9892,
+      "RMSE": 8812.94,
+      "MAE": 3388.46,
+      "MAPE": 0.084,
+      "within_10_pct_accuracy": 0.8059,
+      "within_20_pct_accuracy": 0.9073,
+      "accuracy": 0.9287,
+      "precision": 0.9293,
+      "recall": 0.9287,
+      "f1_score": 0.9289,
+      "f1_macro": 0.9292
+    },
+    {
+      "name": "Random Forest",
+      "cv_r2_mean": 0.9816,
+      "cv_r2_std": 0.0015,
+      "R2_score": 0.9843,
+      "RMSE": 10599.74,
+      "MAE": 4149.35,
+      "MAPE": 0.1224,
+      "within_10_pct_accuracy": 0.7845,
+      "within_20_pct_accuracy": 0.8922,
+      "accuracy": 0.9184,
+      "precision": 0.9202,
+      "recall": 0.9184,
+      "f1_score": 0.9189,
+      "f1_macro": 0.9192
+    },
+    {
+      "name": "HistGradientBoosting",
+      "cv_r2_mean": 0.9737,
+      "cv_r2_std": 0.0016,
+      "R2_score": 0.975,
+      "RMSE": 13393.82,
+      "MAE": 7358.45,
+      "MAPE": 0.2133,
+      "within_10_pct_accuracy": 0.5313,
+      "within_20_pct_accuracy": 0.7399,
+      "accuracy": 0.8145,
+      "precision": 0.8198,
+      "recall": 0.8145,
+      "f1_score": 0.8158,
+      "f1_macro": 0.8165
+    },
+    {
+      "name": "Decision Tree",
+      "cv_r2_mean": 0.9703,
+      "cv_r2_std": 0.0027,
+      "R2_score": 0.9653,
+      "RMSE": 15785.62,
+      "MAE": 5058.02,
+      "MAPE": 0.1117,
+      "within_10_pct_accuracy": 0.7675,
+      "within_20_pct_accuracy": 0.8689,
+      "accuracy": 0.9096,
+      "precision": 0.9106,
+      "recall": 0.9096,
+      "f1_score": 0.9099,
+      "f1_macro": 0.9102
+    },
+    {
+      "name": "Gradient Boosting",
+      "cv_r2_mean": 0.9069,
+      "cv_r2_std": 0.0036,
+      "R2_score": 0.9058,
+      "RMSE": 26007.17,
+      "MAE": 16504.0,
+      "MAPE": 0.5124,
+      "within_10_pct_accuracy": 0.2741,
+      "within_20_pct_accuracy": 0.4685,
+      "accuracy": 0.6524,
+      "precision": 0.6585,
+      "recall": 0.6524,
+      "f1_score": 0.6531,
+      "f1_macro": 0.6542
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "Item",
+      "label": "Crop Type",
+      "importance": 0.6137
+    },
+    {
+      "feature": "average_rain_fall_mm_per_year",
+      "label": "Annual Rainfall (mm)",
+      "importance": 0.1035
+    },
+    {
+      "feature": "Area",
+      "label": "Country / Region",
+      "importance": 0.0942
+    },
+    {
+      "feature": "pesticides_tonnes",
+      "label": "Pesticides (tonnes)",
+      "importance": 0.0814
+    },
+    {
+      "feature": "avg_temp",
+      "label": "Avg Temperature (\u00b0C)",
+      "importance": 0.0763
+    },
+    {
+      "feature": "Year",
+      "label": "Harvest Year",
+      "importance": 0.0309
+    }
+  ],
+  "scatter_sample": [
+    {
+      "actual": 48950.0,
+      "predicted": 48870.9,
+      "crop": "Rice, paddy",
+      "area": "Dominican Republic"
+    },
+    {
+      "actual": 23256.0,
+      "predicted": 28263.0,
+      "crop": "Sorghum",
+      "area": "Turkey"
+    },
+    {
+      "actual": 55195.0,
+      "predicted": 46040.2,
+      "crop": "Rice, paddy",
+      "area": "Rwanda"
+    },
+    {
+      "actual": 54201.0,
+      "predicted": 55396.6,
+      "crop": "Yams",
+      "area": "Haiti"
+    },
+    {
+      "actual": 28347.0,
+      "predicted": 26312.0,
+      "crop": "Wheat",
+      "area": "Spain"
+    },
+    {
+      "actual": 5679.0,
+      "predicted": 5686.4,
+      "crop": "Soybeans",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 13142.0,
+      "predicted": 16234.0,
+      "crop": "Soybeans",
+      "area": "Zimbabwe"
+    },
+    {
+      "actual": 20733.0,
+      "predicted": 20676.4,
+      "crop": "Maize",
+      "area": "Saudi Arabia"
+    },
+    {
+      "actual": 28178.0,
+      "predicted": 30015.6,
+      "crop": "Rice, paddy",
+      "area": "Malaysia"
+    },
+    {
+      "actual": 245277.0,
+      "predicted": 245277.0,
+      "crop": "Cassava",
+      "area": "India"
+    },
+    {
+      "actual": 23733.0,
+      "predicted": 23754.2,
+      "crop": "Wheat",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 14416.0,
+      "predicted": 14747.7,
+      "crop": "Wheat",
+      "area": "Nepal"
+    },
+    {
+      "actual": 32888.0,
+      "predicted": 32082.1,
+      "crop": "Sorghum",
+      "area": "Mexico"
+    },
+    {
+      "actual": 26365.0,
+      "predicted": 26711.6,
+      "crop": "Soybeans",
+      "area": "Brazil"
+    },
+    {
+      "actual": 8913.0,
+      "predicted": 8846.3,
+      "crop": "Maize",
+      "area": "Lesotho"
+    },
+    {
+      "actual": 37823.0,
+      "predicted": 42053.8,
+      "crop": "Wheat",
+      "area": "Croatia"
+    },
+    {
+      "actual": 20308.0,
+      "predicted": 19899.7,
+      "crop": "Potatoes",
+      "area": "Central African Republic"
+    },
+    {
+      "actual": 36276.0,
+      "predicted": 33128.6,
+      "crop": "Wheat",
+      "area": "Latvia"
+    },
+    {
+      "actual": 38122.0,
+      "predicted": 35173.0,
+      "crop": "Soybeans",
+      "area": "Italy"
+    },
+    {
+      "actual": 63105.0,
+      "predicted": 63041.7,
+      "crop": "Sweet potatoes",
+      "area": "El Salvador"
+    },
+    {
+      "actual": 17922.0,
+      "predicted": 17922.0,
+      "crop": "Maize",
+      "area": "India"
+    },
+    {
+      "actual": 36409.0,
+      "predicted": 35950.0,
+      "crop": "Rice, paddy",
+      "area": "Ukraine"
+    },
+    {
+      "actual": 17350.0,
+      "predicted": 17294.4,
+      "crop": "Rice, paddy",
+      "area": "Mali"
+    },
+    {
+      "actual": 106667.0,
+      "predicted": 106408.2,
+      "crop": "Cassava",
+      "area": "Papua New Guinea"
+    },
+    {
+      "actual": 49688.0,
+      "predicted": 49997.6,
+      "crop": "Wheat",
+      "area": "Mexico"
+    },
+    {
+      "actual": 36447.0,
+      "predicted": 31425.7,
+      "crop": "Wheat",
+      "area": "Spain"
+    },
+    {
+      "actual": 6571.0,
+      "predicted": 10626.2,
+      "crop": "Sorghum",
+      "area": "Mali"
+    },
+    {
+      "actual": 41734.0,
+      "predicted": 40905.1,
+      "crop": "Rice, paddy",
+      "area": "Chile"
+    },
+    {
+      "actual": 3051.0,
+      "predicted": 6177.9,
+      "crop": "Sorghum",
+      "area": "Lesotho"
+    },
+    {
+      "actual": 2415.0,
+      "predicted": 4436.0,
+      "crop": "Wheat",
+      "area": "Lesotho"
+    },
+    {
+      "actual": 13001.0,
+      "predicted": 12972.3,
+      "crop": "Maize",
+      "area": "Dominican Republic"
+    },
+    {
+      "actual": 26744.0,
+      "predicted": 26780.3,
+      "crop": "Soybeans",
+      "area": "Spain"
+    },
+    {
+      "actual": 16791.0,
+      "predicted": 16493.0,
+      "crop": "Soybeans",
+      "area": "Japan"
+    },
+    {
+      "actual": 14698.0,
+      "predicted": 15223.4,
+      "crop": "Wheat",
+      "area": "Australia"
+    },
+    {
+      "actual": 28022.0,
+      "predicted": 28022.0,
+      "crop": "Wheat",
+      "area": "India"
+    },
+    {
+      "actual": 12342.0,
+      "predicted": 13225.0,
+      "crop": "Wheat",
+      "area": "Morocco"
+    },
+    {
+      "actual": 11374.0,
+      "predicted": 12969.1,
+      "crop": "Maize",
+      "area": "Nicaragua"
+    },
+    {
+      "actual": 9621.0,
+      "predicted": 9632.3,
+      "crop": "Sorghum",
+      "area": "India"
+    },
+    {
+      "actual": 26233.0,
+      "predicted": 25892.5,
+      "crop": "Rice, paddy",
+      "area": "Niger"
+    },
+    {
+      "actual": 47762.0,
+      "predicted": 46572.6,
+      "crop": "Rice, paddy",
+      "area": "Mexico"
+    },
+    {
+      "actual": 226823.0,
+      "predicted": 225436.2,
+      "crop": "Potatoes",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 39362.0,
+      "predicted": 39735.7,
+      "crop": "Plantains and others",
+      "area": "Malawi"
+    },
+    {
+      "actual": 21675.0,
+      "predicted": 20408.7,
+      "crop": "Wheat",
+      "area": "Argentina"
+    },
+    {
+      "actual": 114957.0,
+      "predicted": 115077.2,
+      "crop": "Sweet potatoes",
+      "area": "Brazil"
+    },
+    {
+      "actual": 89499.0,
+      "predicted": 82220.2,
+      "crop": "Maize",
+      "area": "Turkey"
+    },
+    {
+      "actual": 141637.0,
+      "predicted": 141637.0,
+      "crop": "Potatoes",
+      "area": "Indonesia"
+    },
+    {
+      "actual": 17631.0,
+      "predicted": 17658.2,
+      "crop": "Maize",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 30423.0,
+      "predicted": 30800.3,
+      "crop": "Sorghum",
+      "area": "Mexico"
+    },
+    {
+      "actual": 25901.0,
+      "predicted": 25918.2,
+      "crop": "Wheat",
+      "area": "India"
+    },
+    {
+      "actual": 250797.0,
+      "predicted": 255881.4,
+      "crop": "Sweet potatoes",
+      "area": "Australia"
+    },
+    {
+      "actual": 158256.0,
+      "predicted": 158624.5,
+      "crop": "Potatoes",
+      "area": "Mexico"
+    },
+    {
+      "actual": 423155.0,
+      "predicted": 431941.0,
+      "crop": "Potatoes",
+      "area": "New Zealand"
+    },
+    {
+      "actual": 12857.0,
+      "predicted": 13377.8,
+      "crop": "Sorghum",
+      "area": "Sri Lanka"
+    },
+    {
+      "actual": 440886.0,
+      "predicted": 439723.7,
+      "crop": "Potatoes",
+      "area": "United Kingdom"
+    },
+    {
+      "actual": 57808.0,
+      "predicted": 58198.2,
+      "crop": "Maize",
+      "area": "Portugal"
+    },
+    {
+      "actual": 47517.0,
+      "predicted": 47680.8,
+      "crop": "Wheat",
+      "area": "Mexico"
+    },
+    {
+      "actual": 137949.0,
+      "predicted": 137633.0,
+      "crop": "Cassava",
+      "area": "Brazil"
+    },
+    {
+      "actual": 21713.0,
+      "predicted": 22634.1,
+      "crop": "Sorghum",
+      "area": "Dominican Republic"
+    },
+    {
+      "actual": 44049.0,
+      "predicted": 43422.6,
+      "crop": "Rice, paddy",
+      "area": "Brazil"
+    },
+    {
+      "actual": 65099.0,
+      "predicted": 76111.3,
+      "crop": "Sweet potatoes",
+      "area": "Rwanda"
+    },
+    {
+      "actual": 84850.0,
+      "predicted": 84850.0,
+      "crop": "Sweet potatoes",
+      "area": "India"
+    },
+    {
+      "actual": 29712.0,
+      "predicted": 28637.0,
+      "crop": "Soybeans",
+      "area": "Argentina"
+    },
+    {
+      "actual": 10121.0,
+      "predicted": 10121.0,
+      "crop": "Soybeans",
+      "area": "India"
+    },
+    {
+      "actual": 10004.0,
+      "predicted": 15211.2,
+      "crop": "Sweet potatoes",
+      "area": "Mauritania"
+    },
+    {
+      "actual": 168278.0,
+      "predicted": 167073.4,
+      "crop": "Sweet potatoes",
+      "area": "Jamaica"
+    },
+    {
+      "actual": 15891.0,
+      "predicted": 14556.6,
+      "crop": "Maize",
+      "area": "Guinea"
+    },
+    {
+      "actual": 16807.0,
+      "predicted": 16839.8,
+      "crop": "Maize",
+      "area": "India"
+    },
+    {
+      "actual": 18000.0,
+      "predicted": 21197.0,
+      "crop": "Rice, paddy",
+      "area": "Iraq"
+    },
+    {
+      "actual": 10000.0,
+      "predicted": 10029.4,
+      "crop": "Soybeans",
+      "area": "Morocco"
+    },
+    {
+      "actual": 37145.0,
+      "predicted": 37377.2,
+      "crop": "Maize",
+      "area": "Brazil"
+    },
+    {
+      "actual": 10133.0,
+      "predicted": 11339.9,
+      "crop": "Maize",
+      "area": "Senegal"
+    },
+    {
+      "actual": 10236.0,
+      "predicted": 10236.0,
+      "crop": "Soybeans",
+      "area": "India"
+    },
+    {
+      "actual": 250695.0,
+      "predicted": 244067.8,
+      "crop": "Potatoes",
+      "area": "Italy"
+    },
+    {
+      "actual": 34419.0,
+      "predicted": 34130.4,
+      "crop": "Sorghum",
+      "area": "Australia"
+    },
+    {
+      "actual": 17480.0,
+      "predicted": 22329.0,
+      "crop": "Soybeans",
+      "area": "Austria"
+    },
+    {
+      "actual": 23796.0,
+      "predicted": 23831.9,
+      "crop": "Wheat",
+      "area": "India"
+    },
+    {
+      "actual": 125694.0,
+      "predicted": 123987.9,
+      "crop": "Maize",
+      "area": "Qatar"
+    },
+    {
+      "actual": 201457.0,
+      "predicted": 189407.6,
+      "crop": "Potatoes",
+      "area": "Spain"
+    },
+    {
+      "actual": 26972.0,
+      "predicted": 26972.0,
+      "crop": "Rice, paddy",
+      "area": "India"
+    },
+    {
+      "actual": 10000.0,
+      "predicted": 9902.4,
+      "crop": "Sorghum",
+      "area": "Iraq"
+    },
+    {
+      "actual": 64088.0,
+      "predicted": 72268.1,
+      "crop": "Potatoes",
+      "area": "Rwanda"
+    },
+    {
+      "actual": 9106.0,
+      "predicted": 9106.0,
+      "crop": "Soybeans",
+      "area": "India"
+    },
+    {
+      "actual": 162540.0,
+      "predicted": 162540.0,
+      "crop": "Potatoes",
+      "area": "India"
+    },
+    {
+      "actual": 189468.0,
+      "predicted": 188134.7,
+      "crop": "Potatoes",
+      "area": "Saudi Arabia"
+    },
+    {
+      "actual": 9692.0,
+      "predicted": 9103.6,
+      "crop": "Sorghum",
+      "area": "Ghana"
+    },
+    {
+      "actual": 242399.0,
+      "predicted": 242906.5,
+      "crop": "Potatoes",
+      "area": "Mexico"
+    },
+    {
+      "actual": 80.0,
+      "predicted": 561.8,
+      "crop": "Soybeans",
+      "area": "Tajikistan"
+    },
+    {
+      "actual": 4599.0,
+      "predicted": 4610.9,
+      "crop": "Sorghum",
+      "area": "Tunisia"
+    },
+    {
+      "actual": 20167.0,
+      "predicted": 20063.0,
+      "crop": "Sorghum",
+      "area": "Brazil"
+    },
+    {
+      "actual": 26005.0,
+      "predicted": 26005.0,
+      "crop": "Soybeans",
+      "area": "Canada"
+    },
+    {
+      "actual": 23429.0,
+      "predicted": 23520.2,
+      "crop": "Maize",
+      "area": "Mexico"
+    },
+    {
+      "actual": 27143.0,
+      "predicted": 22306.2,
+      "crop": "Soybeans",
+      "area": "El Salvador"
+    },
+    {
+      "actual": 349826.0,
+      "predicted": 346924.2,
+      "crop": "Potatoes",
+      "area": "South Africa"
+    },
+    {
+      "actual": 28162.0,
+      "predicted": 28168.3,
+      "crop": "Soybeans",
+      "area": "Brazil"
+    },
+    {
+      "actual": 5515.0,
+      "predicted": 5924.4,
+      "crop": "Maize",
+      "area": "Morocco"
+    },
+    {
+      "actual": 343433.0,
+      "predicted": 343433.0,
+      "crop": "Cassava",
+      "area": "India"
+    },
+    {
+      "actual": 23020.0,
+      "predicted": 23003.3,
+      "crop": "Rice, paddy",
+      "area": "Brazil"
+    },
+    {
+      "actual": 62031.0,
+      "predicted": 63328.7,
+      "crop": "Sweet potatoes",
+      "area": "Dominican Republic"
+    },
+    {
+      "actual": 9209.0,
+      "predicted": 12279.4,
+      "crop": "Maize",
+      "area": "Malawi"
+    },
+    {
+      "actual": 20802.0,
+      "predicted": 21111.9,
+      "crop": "Wheat",
+      "area": "Brazil"
+    },
+    {
+      "actual": 94286.0,
+      "predicted": 96400.8,
+      "crop": "Plantains and others",
+      "area": "Malawi"
+    },
+    {
+      "actual": 20000.0,
+      "predicted": 17841.6,
+      "crop": "Soybeans",
+      "area": "Albania"
+    },
+    {
+      "actual": 63580.0,
+      "predicted": 63905.1,
+      "crop": "Wheat",
+      "area": "Egypt"
+    },
+    {
+      "actual": 160294.0,
+      "predicted": 160294.0,
+      "crop": "Potatoes",
+      "area": "India"
+    },
+    {
+      "actual": 31218.0,
+      "predicted": 30856.5,
+      "crop": "Rice, paddy",
+      "area": "Ecuador"
+    },
+    {
+      "actual": 16015.0,
+      "predicted": 16022.4,
+      "crop": "Maize",
+      "area": "India"
+    },
+    {
+      "actual": 82835.0,
+      "predicted": 82835.0,
+      "crop": "Sweet potatoes",
+      "area": "India"
+    },
+    {
+      "actual": 70128.0,
+      "predicted": 70015.8,
+      "crop": "Maize",
+      "area": "Canada"
+    },
+    {
+      "actual": 25539.0,
+      "predicted": 25816.7,
+      "crop": "Sorghum",
+      "area": "Australia"
+    },
+    {
+      "actual": 250994.0,
+      "predicted": 249665.8,
+      "crop": "Potatoes",
+      "area": "Canada"
+    },
+    {
+      "actual": 26921.0,
+      "predicted": 29204.8,
+      "crop": "Rice, paddy",
+      "area": "Ecuador"
+    },
+    {
+      "actual": 81356.0,
+      "predicted": 86012.3,
+      "crop": "Sweet potatoes",
+      "area": "Portugal"
+    },
+    {
+      "actual": 45422.0,
+      "predicted": 46391.9,
+      "crop": "Rice, paddy",
+      "area": "Dominican Republic"
+    },
+    {
+      "actual": 33571.0,
+      "predicted": 35965.0,
+      "crop": "Sorghum",
+      "area": "Peru"
+    },
+    {
+      "actual": 42373.0,
+      "predicted": 41559.6,
+      "crop": "Rice, paddy",
+      "area": "Mauritania"
+    },
+    {
+      "actual": 56912.0,
+      "predicted": 57011.4,
+      "crop": "Maize",
+      "area": "Australia"
+    },
+    {
+      "actual": 48971.0,
+      "predicted": 36885.3,
+      "crop": "Sweet potatoes",
+      "area": "Ecuador"
+    },
+    {
+      "actual": 150000.0,
+      "predicted": 139383.9,
+      "crop": "Cassava",
+      "area": "Mauritius"
+    },
+    {
+      "actual": 13846.0,
+      "predicted": 13341.7,
+      "crop": "Rice, paddy",
+      "area": "Iraq"
+    },
+    {
+      "actual": 28754.0,
+      "predicted": 33996.1,
+      "crop": "Potatoes",
+      "area": "Cameroon"
+    },
+    {
+      "actual": 25827.0,
+      "predicted": 46756.7,
+      "crop": "Maize",
+      "area": "Algeria"
+    },
+    {
+      "actual": 127560.0,
+      "predicted": 123804.7,
+      "crop": "Cassava",
+      "area": "Ghana"
+    },
+    {
+      "actual": 73664.0,
+      "predicted": 75513.7,
+      "crop": "Maize",
+      "area": "Germany"
+    },
+    {
+      "actual": 31537.0,
+      "predicted": 31537.0,
+      "crop": "Rice, paddy",
+      "area": "India"
+    },
+    {
+      "actual": 34481.0,
+      "predicted": 34676.8,
+      "crop": "Sorghum",
+      "area": "Mexico"
+    },
+    {
+      "actual": 15984.0,
+      "predicted": 16412.3,
+      "crop": "Maize",
+      "area": "Nepal"
+    },
+    {
+      "actual": 182528.0,
+      "predicted": 165967.5,
+      "crop": "Sweet potatoes",
+      "area": "Jamaica"
+    },
+    {
+      "actual": 120000.0,
+      "predicted": 105402.8,
+      "crop": "Plantains and others",
+      "area": "Cameroon"
+    },
+    {
+      "actual": 58833.0,
+      "predicted": 59351.8,
+      "crop": "Wheat",
+      "area": "Saudi Arabia"
+    },
+    {
+      "actual": 2308.0,
+      "predicted": 7432.4,
+      "crop": "Maize",
+      "area": "Eritrea"
+    },
+    {
+      "actual": 45739.0,
+      "predicted": 45753.7,
+      "crop": "Rice, paddy",
+      "area": "Indonesia"
+    },
+    {
+      "actual": 20361.0,
+      "predicted": 21609.4,
+      "crop": "Soybeans",
+      "area": "Colombia"
+    },
+    {
+      "actual": 5918.0,
+      "predicted": 5953.8,
+      "crop": "Soybeans",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 14713.0,
+      "predicted": 20601.8,
+      "crop": "Maize",
+      "area": "Kenya"
+    },
+    {
+      "actual": 270436.0,
+      "predicted": 270436.0,
+      "crop": "Cassava",
+      "area": "India"
+    },
+    {
+      "actual": 13454.0,
+      "predicted": 13578.3,
+      "crop": "Rice, paddy",
+      "area": "Angola"
+    },
+    {
+      "actual": 25528.0,
+      "predicted": 25604.5,
+      "crop": "Wheat",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 28685.0,
+      "predicted": 28230.5,
+      "crop": "Rice, paddy",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 52691.0,
+      "predicted": 46578.9,
+      "crop": "Sorghum",
+      "area": "Argentina"
+    },
+    {
+      "actual": 385818.0,
+      "predicted": 385818.0,
+      "crop": "Cassava",
+      "area": "India"
+    },
+    {
+      "actual": 235305.0,
+      "predicted": 198683.2,
+      "crop": "Sweet potatoes",
+      "area": "Greece"
+    },
+    {
+      "actual": 8163.0,
+      "predicted": 9347.9,
+      "crop": "Soybeans",
+      "area": "Iraq"
+    },
+    {
+      "actual": 160294.0,
+      "predicted": 160294.0,
+      "crop": "Potatoes",
+      "area": "India"
+    },
+    {
+      "actual": 67941.0,
+      "predicted": 65162.3,
+      "crop": "Rice, paddy",
+      "area": "Italy"
+    },
+    {
+      "actual": 31537.0,
+      "predicted": 31537.0,
+      "crop": "Rice, paddy",
+      "area": "India"
+    },
+    {
+      "actual": 33071.0,
+      "predicted": 32723.8,
+      "crop": "Maize",
+      "area": "Mexico"
+    },
+    {
+      "actual": 42519.0,
+      "predicted": 43010.0,
+      "crop": "Rice, paddy",
+      "area": "Indonesia"
+    },
+    {
+      "actual": 201148.0,
+      "predicted": 202532.9,
+      "crop": "Potatoes",
+      "area": "Greece"
+    },
+    {
+      "actual": 103895.0,
+      "predicted": 97710.1,
+      "crop": "Rice, paddy",
+      "area": "Australia"
+    },
+    {
+      "actual": 77983.0,
+      "predicted": 77070.9,
+      "crop": "Maize",
+      "area": "France"
+    },
+    {
+      "actual": 80361.0,
+      "predicted": 79822.9,
+      "crop": "Wheat",
+      "area": "United Kingdom"
+    },
+    {
+      "actual": 206853.0,
+      "predicted": 199913.0,
+      "crop": "Plantains and others",
+      "area": "Suriname"
+    },
+    {
+      "actual": 100000.0,
+      "predicted": 100000.0,
+      "crop": "Cassava",
+      "area": "Argentina"
+    },
+    {
+      "actual": 42014.0,
+      "predicted": 44279.7,
+      "crop": "Sweet potatoes",
+      "area": "Uganda"
+    },
+    {
+      "actual": 7500.0,
+      "predicted": 7452.4,
+      "crop": "Soybeans",
+      "area": "Burundi"
+    },
+    {
+      "actual": 32599.0,
+      "predicted": 32600.8,
+      "crop": "Maize",
+      "area": "Mexico"
+    },
+    {
+      "actual": 36698.0,
+      "predicted": 25955.7,
+      "crop": "Wheat",
+      "area": "Ukraine"
+    },
+    {
+      "actual": 14316.0,
+      "predicted": 22352.7,
+      "crop": "Sorghum",
+      "area": "Kazakhstan"
+    },
+    {
+      "actual": 238528.0,
+      "predicted": 238179.8,
+      "crop": "Cassava",
+      "area": "India"
+    },
+    {
+      "actual": 17482.0,
+      "predicted": 17450.2,
+      "crop": "Sorghum",
+      "area": "Guatemala"
+    },
+    {
+      "actual": 41786.0,
+      "predicted": 39143.3,
+      "crop": "Rice, paddy",
+      "area": "Albania"
+    },
+    {
+      "actual": 30455.0,
+      "predicted": 26275.1,
+      "crop": "Maize",
+      "area": "Malaysia"
+    },
+    {
+      "actual": 17812.0,
+      "predicted": 17004.2,
+      "crop": "Wheat",
+      "area": "Australia"
+    },
+    {
+      "actual": 28645.0,
+      "predicted": 28685.5,
+      "crop": "Wheat",
+      "area": "Canada"
+    },
+    {
+      "actual": 27156.0,
+      "predicted": 26925.4,
+      "crop": "Wheat",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 35714.0,
+      "predicted": 34644.1,
+      "crop": "Soybeans",
+      "area": "Turkey"
+    },
+    {
+      "actual": 113360.0,
+      "predicted": 113668.3,
+      "crop": "Sweet potatoes",
+      "area": "Brazil"
+    },
+    {
+      "actual": 232463.0,
+      "predicted": 232463.0,
+      "crop": "Cassava",
+      "area": "India"
+    },
+    {
+      "actual": 174581.0,
+      "predicted": 183974.7,
+      "crop": "Sweet potatoes",
+      "area": "Mexico"
+    },
+    {
+      "actual": 74922.0,
+      "predicted": 78098.3,
+      "crop": "Cassava",
+      "area": "Senegal"
+    },
+    {
+      "actual": 18006.0,
+      "predicted": 16718.7,
+      "crop": "Maize",
+      "area": "Uganda"
+    },
+    {
+      "actual": 57399.0,
+      "predicted": 56574.6,
+      "crop": "Rice, paddy",
+      "area": "Ukraine"
+    },
+    {
+      "actual": 50999.0,
+      "predicted": 49043.0,
+      "crop": "Wheat",
+      "area": "Mexico"
+    },
+    {
+      "actual": 241821.0,
+      "predicted": 241941.3,
+      "crop": "Potatoes",
+      "area": "Turkey"
+    },
+    {
+      "actual": 192973.0,
+      "predicted": 192973.0,
+      "crop": "Potatoes",
+      "area": "India"
+    },
+    {
+      "actual": 16420.0,
+      "predicted": 16907.2,
+      "crop": "Soybeans",
+      "area": "Ecuador"
+    },
+    {
+      "actual": 34154.0,
+      "predicted": 34215.9,
+      "crop": "Maize",
+      "area": "Pakistan"
+    },
+    {
+      "actual": 13755.0,
+      "predicted": 14554.9,
+      "crop": "Soybeans",
+      "area": "Morocco"
+    },
+    {
+      "actual": 7715.0,
+      "predicted": 7715.0,
+      "crop": "Sorghum",
+      "area": "India"
+    },
+    {
+      "actual": 55463.0,
+      "predicted": 58590.6,
+      "crop": "Sorghum",
+      "area": "Italy"
+    }
+  ],
+  "previous_artifact_note": "The original Colab-exported model accidentally loaded csv_files[0] (pesticides.csv, 4,349 rows) instead of yield_df.csv. This model is retrained cleanly on deduplicated yield_df.csv crop yield data."
 }
