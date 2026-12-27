@@ -103,13 +103,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👥 Authors
 
 - **Samarth Arora** - [@samartharora25](https://github.com/samartharora25)
-- **Jhanvi Goel**
-- **Shivanshu Prakash**
-- **Ishita Singh**
-- **Ashish Kumar Vaish**
-- **Yagas Vashisht**
-- **Nisha Kumari**
-- **Vansh Aggarwal**
+
 
 ## 🙏 Acknowledgments
 
